@@ -83,4 +83,5 @@ Unfortunately, only one device can be flashed at a time.  Tuya-CloudCutter has s
 `-p` is the slug of the device you wish to use.  This will match the name of the device directory in the `device-profiles` directory.  This will only be present after selecting the device once through the normal methods.
 
 Cutting - `-s SSID PASSWORD` will pass your SSID and password in so you don't have to manually type it later.  If your SSID or PASSWORD contain spaces, you will need to quote each value.  Some special characters may need escaping.  If that is a problem, use the regular input mode instead.
+
 Custom Firmware Flashing - `-f` is the filename (without any path, ex: `bk7231t_app.ota.ug.bin`) that exists in the `custom-firmware` directory.
