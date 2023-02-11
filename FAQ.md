@@ -41,7 +41,7 @@ No, cutting is permanent, as the secret values shared with Tuya are removed and 
 
 ## I have already cut my device, but it is not working as expected, what should I do?
 
-You can cut a device as many times as you want with no repercussions.  However, flashing your device is permanent, and there is no easy way back.
+You can cut a device as many times as you want with no repercussions.  However, flashing your device is permanent, and there is no easy way back.  You can try selecting any other device that shares the same profile with your device.  If there is only one available, and it does not work, 3rd party firmware flashing may be your only viable option.
 
 ---
 
