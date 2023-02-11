@@ -9,6 +9,7 @@
 * [How do I find out what firmware version my device has?](#how-do-i-find-out-what-firmware-version-my-device-has)
 * [I'm not sure what module is in my device, how do I find out?](#im-not-sure-what-module-is-in-my-device-how-do-i-find-out)
 * [I have flashed an incorrect firmware and my device no longer responds, what can I do?](#i-have-flashed-an-incorrect-firmware-and-my-device-no-longer-responds-what-can-i-do)
+* [I have a lot of the same device to flash, how can I make the process easier?](#i-have-a-lot-of-the-same-device-to-flash-how-can-i-make-the-process-easier)
 
 ## How do I put my device into slow-blink AP mode?
 
@@ -55,3 +56,11 @@ Beyond BSSID, the Tuya firmware version number may give a hint to which module i
 
 ## I have flashed an incorrect firmware and my device no longer responds, what can I do?
 The only solution to a bad flash is to serial flash the device.  Once the device has been OTA flashed once, it cannot be flashed by Tuya-CloudCutter again.
+
+## I have a lot of the same device to flash, how can I make the process easier?
+Unfortunately, only one device can be flashed at a time.  Tuya-CloudCutter has some input parameters that can make device selection quicker, but you must complete the process once with the normal input method (without needing more advanced instructions).  Once you have done one device, you can then use the `-p` parameter and the `-s` parameter if you are cutting or the `-f` parameter if you are flashing custom firmware.
+
+`-p` is the slug of the device you wish to use.  This will match the name of the device directory in the `device-profiles` directory.  This will only be present after selecting the device once through the normal methods.
+
+Cutting - `-s SSID PASSWORD` will pass your SSID and password in so you don't have to manually type it later.  If your SSID or PASSWORD contain spaces, you will need to quote each value.  Some special characters may need escaping.  If that is a problem, use the regular input mode instead.
+Custom Firmware Flashing - `-f` is the filename (without any path, ex: `bk7231t_app.ota.ug.bin`) that exists in the `custom-firmware` directory.
