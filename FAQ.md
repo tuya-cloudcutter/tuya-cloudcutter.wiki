@@ -31,7 +31,7 @@ Cutting keeps the existing Tuya software/operating system on your device and let
 
 ## Can I uncut a device and connect it back to Tuya?
 
-No, cutting is permanent, as the secret values shared with Tuya are removed and cannot be recreated.
+No, cutting is permanent, as the secret values shared with Tuya are removed and cannot be recreated.  If that functionality no longer meets your needs, you may need to consider a 3rd party firmware instead.
 
 ## I have already cut my device, but it is not working as expected, what should I do?
 
