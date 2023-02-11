@@ -54,6 +54,8 @@ Tuya ships devices with many modules, Beken, Realtek, and Espressif being the mo
 
 Beyond BSSID, the Tuya firmware version number may give a hint to which module is present.
 
+Espressif and Realtek devices are not supported by Tuya-CloudCutter.
+
 ## I have flashed an incorrect firmware and my device no longer responds, what can I do?
 The only solution to a bad flash is to serial flash the device.  Once the device has been OTA flashed once, it cannot be flashed by Tuya-CloudCutter again.
 
