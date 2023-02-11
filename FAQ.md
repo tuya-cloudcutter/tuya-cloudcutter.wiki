@@ -26,28 +26,42 @@ Some devices allow you to go straight to `AP Mode` by doing the off/on process 6
 
 See https://support.tuya.com/en/help/_detail/K9hut3w10nby8 for more information.
 
+---
+
 ## What is the difference between cutting and flashing?
 Cutting keeps the existing Tuya software/operating system on your device and lets you use the original functionality, with the exception that it will no longer connect to Tuya's cloud service at all.  You can use local alternatives to control your device such as [LocalTuya](https://github.com/rospogrigio/localtuya) or [TinyTuya](https://github.com/jasonacox/tinytuya).  Firmware flashing replaces the original firmware with the custom firmware you provide.  Currently [ESPHome via LibreTuya](https://docs.libretuya.ml/docs/projects/esphome/) and [OpenBK7231T_App](https://github.com/openshwprojects/OpenBK7231T_App) are viable options for Beken-based devices.
+
+---
 
 ## Can I uncut a device and connect it back to Tuya?
 
 No, cutting is permanent, as the secret values shared with Tuya are removed and cannot be recreated.  If that functionality no longer meets your needs, you may need to consider a 3rd party firmware instead.
 
+---
+
 ## I have already cut my device, but it is not working as expected, what should I do?
 
 You can cut a device as many times as you want with no repercussions.  However, flashing your device is permanent, and there is no easy way back.
+
+---
 
 ## What is the difference between a profile and a schema?
 
 A profile is something shared by a group (but not all) devices.  A schema is usually specific to a device model.  The profile is the core of the exploit used by Tuya-CloudCutter, but the schema is what ensures you have proper local control for cut devices.  Several classes of devices may share a profile with similar devices (such as bulbs may share a profile with other bulbs, or plugs may share a profile with other plugs), but each device has a schema that instructs Tuya's firmware how to control the device, so even if two bulbs have the same features and profile, they may have different schemas.
 
+---
+
 ## I plan to use a 3rd party firmware, do I need to worry about device schemas?
 No, the schema is only relevant when cutting a device.  To flash a device that shares an existing profile, choose `By firmware version and name`.  It will first instruct you to choose a firmware version, then a manufacturer, then a model.  For firmware flashing, you may choose any manufacturer and model, it will not make any difference, only the firmware version matters.
+
+---
 
 ## How do I find out what firmware version my device has?
 The only currently known way is to pair your device with the SmartLife app (or whatever branded app your device uses), select the device, select the pencil icon (sometimes displayed as 3 dots instead) in the upper-right-hand corner, and select `Device Update`.  Do not worry, this will not automatically start an update, it will take you to a screen that will show one or two versions.  The `Main Module` version is what you need to know.
 
 If your device instantly instructs you to update, you may not be able to see your current version, it may only show you the available version to update to.  You can only assume a lower version is currently installed.  It may be difficult to get to the pencil menu because of a prompt to update, but that Update Firmware button will take you to the same `Device Update` screen.
+
+---
 
 ## I'm not sure what module is in my device, how do I find out?
 Tuya ships devices with many modules, Beken, Realtek, and Espressif being the most common.  You can determine if your device is Espressif or Beken/Realtek by putting your device into `AP Mode` and getting the BSSID (note, not the SSID.  A BSSID is a MAC address in the form of ??:??:??:??:??:??) with an wifi analyzer and look it up with a mac address lookup database such as [macaddress.io](https://macaddress.io/).  If the address is not found or says the vendor company name is `Espressif Inc` the device is Espressif and not supported by Tuya-CloudCutter.  If the vendor company name is `Tuya Smart Inc`, the device is either Beken or Realtek.  There is currently no way to distinguish between the two by BSSID.
@@ -56,8 +70,12 @@ Beyond BSSID, the Tuya firmware version number may give a hint to which module i
 
 Espressif and Realtek devices are not supported by Tuya-CloudCutter.
 
+---
+
 ## I have flashed an incorrect firmware and my device no longer responds, what can I do?
 The only solution to a bad flash is to serial flash the device.  Once the device has been OTA flashed once, it cannot be flashed by Tuya-CloudCutter again.
+
+---
 
 ## I have a lot of the same device to flash, how can I make the process easier?
 Unfortunately, only one device can be flashed at a time.  Tuya-CloudCutter has some input parameters that can make device selection quicker, but you must complete the process once with the normal input method (without needing more advanced instructions).  Once you have done one device, you can then use the `-p` parameter and the `-s` parameter if you are cutting or the `-f` parameter if you are flashing custom firmware.
