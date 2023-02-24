@@ -100,6 +100,6 @@ Custom Firmware Flashing: `-f` is the filename (without any path, ex: `bk7231t_a
 Some Linux distributions use loop-back DNS queries, where they run their own DNS daemon on 127.0.0.1 and generate their own DNS resolver chain.  This is a bit outside of the scope for Tuya-CloudCutter to resolve on it's own, it will only do the bare minimum of making sure it can exploit DNS requests during the exploit process by asking to stop the current DNS daemon.  To work around this, you generally have two options:
 
 1. Run Tuya-CloudCutter choosing `no` when requested to kill the service at port 53, let it build the docker image, then select your device mfg/make/firmware version, then cancel out with `CTRL+C` when it asks for device interaction.  Then run again, selecting `yes` to killing the service at port 53.
-2. Add an external nameserver to your `/etc/resolve.conf` DNS configuration file.  This will likely be overridden the next time your DNS service starts back up.  Valid options may be `nameserver 1.1.1.1`, `nameserver 8.8.8.8`, or 'nameserver 9.9.9.9`
+2. Add an external nameserver to your `/etc/resolve.conf` DNS configuration file.  This will likely be overridden the next time your DNS service starts back up.  Valid options may be `nameserver 1.1.1.1`, `nameserver 8.8.8.8`, or `nameserver 9.9.9.9`
 
 After you complete the Tuya-CloudCutter process, you may need to restart your OS or DNS service to resume normal internet functionality.
