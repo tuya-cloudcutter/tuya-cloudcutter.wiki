@@ -10,6 +10,7 @@
 * [I'm not sure what module is in my device, how do I find out?](#im-not-sure-what-module-is-in-my-device-how-do-i-find-out)
 * [I have flashed an incorrect firmware and my device no longer responds, what can I do?](#i-have-flashed-an-incorrect-firmware-and-my-device-no-longer-responds-what-can-i-do)
 * [I have a lot of the same device to flash, how can I make the process easier?](#i-have-a-lot-of-the-same-device-to-flash-how-can-i-make-the-process-easier)
+* [Tuya-CloudCutter stops my DNS, but then fails to download docker images or profile data, how can this be resolved?](#tuya-cloudcutter-stops-my-dns-but-then-fails-to-download-docker-images-or-profile-data-how-can-this-be-resolved)
 
 ## How do I put my device into slow-blink AP mode?
 
@@ -29,6 +30,7 @@ See https://support.tuya.com/en/help/_detail/K9hut3w10nby8 for more information.
 ---
 
 ## What is the difference between cutting and flashing?
+
 Cutting keeps the existing Tuya software/operating system on your device and lets you use the original functionality, with the exception that it will no longer connect to Tuya's cloud service at all.  You can use local alternatives to control your device such as [LocalTuya](https://github.com/rospogrigio/localtuya) or [TinyTuya](https://github.com/jasonacox/tinytuya).  Firmware flashing replaces the original firmware with the custom firmware you provide.  Currently [ESPHome via LibreTuya](https://docs.libretuya.ml/docs/projects/esphome/) and [OpenBK7231T_App](https://github.com/openshwprojects/OpenBK7231T_App) are viable options for Beken-based devices.
 
 ---
@@ -52,11 +54,13 @@ A profile is something shared by a group of (but not all) devices.  A schema is 
 ---
 
 ## I plan to use a 3rd party firmware, do I need to worry about device schemas?
+
 No, the schema is only relevant when cutting a device.  To flash a device that shares an existing profile, choose `By firmware version and name`.  It will first instruct you to choose a firmware version, then a manufacturer, then a model.  For firmware flashing, you may choose any manufacturer and model, it will not make any difference, only the firmware version matters.
 
 ---
 
 ## How do I find out what firmware version my device has?
+
 The only currently known way is to pair your device with the SmartLife app (or whatever branded app your device uses), select the device, select the pencil icon (sometimes displayed as 3 dots instead) in the upper-right-hand corner, and select `Device Update`.  Do not worry, this will not automatically start an update, it will take you to a screen that will show one or two versions.  The `Main Module` version is what you need to know.
 
 If your device instantly instructs you to update, you may not be able to see your current version, it may only show you the available version to update to.  You can only assume a lower version is currently installed.  It may be difficult to get to the pencil menu because of a prompt to update, but that Update Firmware button will take you to the same `Device Update` screen.
@@ -64,6 +68,7 @@ If your device instantly instructs you to update, you may not be able to see you
 ---
 
 ## I'm not sure what module is in my device, how do I find out?
+
 Tuya ships devices with many modules, with Beken, Realtek, and Espressif being the most common.  You can determine if your device is Espressif or Beken/Realtek by putting your device into `AP Mode` and getting the BSSID (note, not the SSID.  A BSSID is a MAC address in the form of ??:??:??:??:??:??) with a wifi analyzer and look it up with a mac address lookup database such as [macaddress.io](https://macaddress.io/).  If the address is not found or says the vendor company name is `Espressif Inc` the device is Espressif and not supported by Tuya-CloudCutter.  If the vendor company name is `Tuya Smart Inc`, the device is either Beken or Realtek.  There is currently no way to distinguish between the two by BSSID.
 
 Beyond BSSID, the Tuya firmware version number may give a hint to which module is present.
@@ -73,11 +78,13 @@ Espressif and Realtek devices are not supported by Tuya-CloudCutter.
 ---
 
 ## I have flashed an incorrect firmware and my device no longer responds, what can I do?
+
 The only solution to a bad flash is to serial flash the device.  Once the device has been successfully OTA flashed once, it cannot be flashed by Tuya-CloudCutter again.
 
 ---
 
 ## I have a lot of the same device to flash, how can I make the process easier?
+
 Unfortunately, only one device can be flashed at a time.  Tuya-CloudCutter has some input parameters that can make device selection quicker, but you must complete the process once with the normal input method (without needing more advanced instructions).  Once you have done one device, you can then use the `-p` parameter and the `-s` parameter if you are cutting or the `-f` parameter if you are flashing custom firmware.
 
 `-p` is the slug of the device you wish to use.  This will match the name of the device directory in the `device-profiles` directory.  This will only be present after selecting the device once through the normal methods.
@@ -85,3 +92,14 @@ Unfortunately, only one device can be flashed at a time.  Tuya-CloudCutter has s
 Cutting: `-s SSID PASSWORD` will pass your SSID and password in so you don't have to manually type it later.  If your SSID or PASSWORD contain spaces, you will need to quote each value.  Some special characters may need escaping.  If that is a problem, use the regular input mode instead.
 
 Custom Firmware Flashing: `-f` is the filename (without any path, ex: `bk7231t_app.ota.ug.bin`) that exists in the `custom-firmware` directory.
+
+---
+
+## Tuya-CloudCutter stops my DNS, but then fails to download docker images or profile data, how can this be resolved?
+
+Some Linux distributions use loop-back DNS queries, where they run their own DNS daemon on 127.0.0.1 and generate their own DNS resolver chain.  This is a bit outside of the scope for Tuya-CloudCutter to resolve on it's own, it will only do the bare minimum of making sure it can exploit DNS requests during the exploit process by asking to stop the current DNS daemon.  To work around this, you generally have two options:
+
+1. Run Tuya-CloudCutter choosing `no` when requested to kill the service at port 53, let it build the docker image, then select your device mfg/make/firmware version, then cancel out with `CTRL+C` when it asks for device interaction.  Then run again, selecting `yes` to killing the service at port 53.
+2. Add an external nameserver to your `/etc/resolve.conf` DNS configuration file.  This will likely be overridden the next time your DNS service starts back up.  Valid options may be `nameserver 1.1.1.1`, `nameserver 8.8.8.8`, or 'nameserver 9.9.9.9`
+
+After you complete the Tuya-CloudCutter process, you may need to restart your OS or DNS service to resume normal internet functionality.
