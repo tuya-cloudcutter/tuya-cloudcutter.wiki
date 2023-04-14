@@ -66,6 +66,8 @@ The only currently known way is to pair your device with the SmartLife app (or w
 
 If your device instantly instructs you to update, you may not be able to see your current version, it may only show you the available version to update to.  You can only assume a lower version is currently installed.  It may be difficult to get to the pencil menu because of a prompt to update, but that Update Firmware button will take you to the same `Device Update` screen.
 
+If your device is not supported by manufacturer and model, you may use this information to instead choose `By firmware version and name` where the version number must match, and if there are multiple, the name must best match the device function you are trying to update.  Please note this method is generally not recommended for cutting as the device may not have full functionality.  We generally only recommend this option for flashing 3rd party firmware.
+
 ---
 
 ## I'm not sure what module is in my device, how do I find out?
