@@ -11,6 +11,7 @@
 * [I have flashed an incorrect firmware and my device no longer responds, what can I do?](#i-have-flashed-an-incorrect-firmware-and-my-device-no-longer-responds-what-can-i-do)
 * [I have a lot of the same device to flash, how can I make the process easier?](#i-have-a-lot-of-the-same-device-to-flash-how-can-i-make-the-process-easier)
 * [Tuya-CloudCutter stops my DNS, but then fails to download docker images or profile data, how can this be resolved?](#tuya-cloudcutter-stops-my-dns-but-then-fails-to-download-docker-images-or-profile-data-how-can-this-be-resolved)
+* [What custom firmware options are available?](#what-custom-firmware-options-are-available)
 
 ## How do I put my device into slow-blink AP mode?
 
@@ -103,3 +104,14 @@ Some Linux distributions use loop-back DNS queries, where they run their own DNS
 2. Add an external nameserver to your `/etc/resolve.conf` DNS configuration file.  This will likely be overridden the next time your DNS service starts back up.  Valid options may be `nameserver 1.1.1.1`, `nameserver 8.8.8.8`, or `nameserver 9.9.9.9`
 
 After you complete the Tuya-CloudCutter process, you may need to restart your OS or DNS service to resume normal internet functionality.
+
+---
+
+## What custom firmware options are available?
+
+There are custom firmware projects already available for BK7231 (*in alphabetical order*):
+
+- [ESPHome](https://github.com/kuba2k2/libretuya-esphome), based on [LibreTuya core](https://github.com/kuba2k2/libretuya) / [docs](https://docs.libretuya.ml/docs/projects/esphome/) - ESPHome is a system to control your devices by simple yet powerful configuration files and control them remotely through Home Automation systems
+- [OpenBK7231T_App](https://github.com/openshwprojects/OpenBK7231T_App) (OpenBeken) / [wiki](https://github.com/openshwprojects/OpenBK7231T_App/wiki/Wiki-Home) - Tasmota/Esphome replacement for new Tuya modules featuring MQTT and Home Assistant compatibility
+
+If your app/project/firmware is not listed here, and you want it to be, this wiki is user editable, or open an issue and we will add it.
