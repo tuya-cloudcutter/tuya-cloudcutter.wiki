@@ -12,6 +12,7 @@
 * [I have a lot of the same device to flash, how can I make the process easier?](#i-have-a-lot-of-the-same-device-to-flash-how-can-i-make-the-process-easier)
 * [Tuya-CloudCutter stops my DNS, but then fails to download docker images or profile data, how can this be resolved?](#tuya-cloudcutter-stops-my-dns-but-then-fails-to-download-docker-images-or-profile-data-how-can-this-be-resolved)
 * [What custom firmware options are available?](#what-custom-firmware-options-are-available)
+* [I have flashed a 3rd party firmware, how can I configure my device?](#i-have-flashed-a-3rd-party-firmware-how-can-i-configure-my-device)
 
 ## How do I put my device into slow-blink AP mode?
 
@@ -117,3 +118,16 @@ There are custom firmware projects already available for BK7231 (*in alphabetica
 - [OpenBK7231T_App](https://github.com/openshwprojects/OpenBK7231T_App) (OpenBeken) / [wiki](https://github.com/openshwprojects/OpenBK7231T_App/wiki/Wiki-Home) - Tasmota/Esphome replacement for new Tuya modules featuring MQTT and Home Assistant compatibility
 
 If your app/project/firmware is not listed here, and you want it to be, this wiki is user editable, or open an issue and we will add it.
+
+---
+
+## I have flashed a 3rd party firmware, how can I configure my device?
+
+For devices with direct matching profiles and schema, CloudCutter provides device configuration data if available, though not all devices provide that data.
+
+- [ESPHome UPK2ESPHome](https://libretuya.github.io/upk2esphome/) provides a way to import an existing CloudCutter profile and generate a base template for the device.
+- [OpenBK7231T_App Configuration Generator](https://openbekeniot.github.io/webapp/templateImporter.html) provides a tool to take CloudCutter device data and generate a template.
+
+If you used a device that only matches profile, the pins may not match, and you may need to probe your device either physically or with a pin scanner such as [ESPHome Kickstart](https://github.com/libretuya/esphome-kickstart) which lets you bind to pins on-the-fly to monitor device interaction.
+
+If a CloudCutter device has no `device_configuration` section or has `user-config-ty`, `iot-config-ty`, or `common-ty` in the profile name, the device is likely TuyaMCU controlled and you must set up a TuyaMCU module on RX1/TX1 to control the device.
