@@ -123,7 +123,7 @@ If your app/project/firmware is not listed here, and you want it to be, this wik
 
 ## I have flashed a 3rd party firmware, how can I configure my device?
 
-For devices with direct matching profiles and schema, CloudCutter provides device configuration data if available, though not all devices provide that data.
+For devices with direct matching profiles and schema, CloudCutter provides device configuration data if available, though not all devices provide that data.  This is a configuration conversion and is not guaranteed to work or may need some tweaking based on known device functionality.  Some devices may have multiple modules and different configurations.  These are meant to be used as templates and adjusting to match your exact device is left to you.
 
 - [ESPHome UPK2ESPHome](https://libretuya.github.io/upk2esphome/) provides a way to import an existing CloudCutter profile and generate a base template for the device.
 - [OpenBK7231T_App Configuration Generator](https://openbekeniot.github.io/webapp/templateImporter.html) provides a tool to take CloudCutter device data and generate a template.
