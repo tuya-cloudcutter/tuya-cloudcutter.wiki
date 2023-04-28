@@ -33,7 +33,7 @@ See https://support.tuya.com/en/help/_detail/K9hut3w10nby8 for more information.
 
 ## What is the difference between cutting and flashing?
 
-Cutting keeps the existing Tuya software/operating system on your device and lets you use the original functionality, with the exception that it will no longer connect to Tuya's cloud service at all.  You can use local alternatives to control your device such as [LocalTuya](https://github.com/rospogrigio/localtuya) or [TinyTuya](https://github.com/jasonacox/tinytuya).  Firmware flashing replaces the original firmware with the custom firmware you provide.  Currently [ESPHome via LibreTuya](https://docs.libretuya.ml/docs/projects/esphome/) and [OpenBK7231T_App](https://github.com/openshwprojects/OpenBK7231T_App) are viable options for Beken-based devices.
+Cutting keeps the existing Tuya software/operating system on your device and lets you use the original functionality, with the exception that it will no longer connect to Tuya's cloud service at all.  You can use local alternatives to control your device such as [LocalTuya](https://github.com/rospogrigio/localtuya) or [TinyTuya](https://github.com/jasonacox/tinytuya).  Firmware flashing replaces the original firmware with the custom firmware you provide.  Currently [ESPHome via LibreTiny](https://docs.libretiny.eu/docs/projects/esphome/) and [OpenBK7231T_App](https://github.com/openshwprojects/OpenBK7231T_App) are viable options for Beken-based devices.
 
 ---
 
@@ -114,7 +114,7 @@ After you complete the Tuya-CloudCutter process, you may need to restart your OS
 
 There are custom firmware projects already available for BK7231 (*in alphabetical order*):
 
-- [ESPHome](https://github.com/kuba2k2/libretuya-esphome), based on [LibreTuya core](https://github.com/kuba2k2/libretuya) / [docs](https://docs.libretuya.ml/docs/projects/esphome/) - ESPHome is a system to control your devices by simple yet powerful configuration files and control them remotely through Home Automation systems
+- [ESPHome](https://github.com/kuba2k2/libretuya-esphome), based on [LibreTiny core](https://github.com/kuba2k2/libretiny) / [docs](https://docs.libretiny.eu/docs/projects/esphome/) - ESPHome is a system to control your devices by simple yet powerful configuration files and control them remotely through Home Automation systems
 - [OpenBK7231T_App](https://github.com/openshwprojects/OpenBK7231T_App) (OpenBeken) / [wiki](https://github.com/openshwprojects/OpenBK7231T_App/wiki/Wiki-Home) - Tasmota/Esphome replacement for new Tuya modules featuring MQTT and Home Assistant compatibility
 
 If your app/project/firmware is not listed here, and you want it to be, this wiki is user editable, or open an issue and we will add it.
@@ -125,9 +125,9 @@ If your app/project/firmware is not listed here, and you want it to be, this wik
 
 For devices with direct matching profiles and schema, CloudCutter provides device configuration data if available, though not all devices provide that data.  This is a configuration conversion and is not guaranteed to work or may need some tweaking based on known device functionality.  Some devices may have multiple modules and different configurations.  These are meant to be used as templates and adjusting to match your exact device is left to you.
 
-- [ESPHome UPK2ESPHome](https://libretuya.github.io/upk2esphome/) provides a way to import an existing CloudCutter profile and generate a base template for the device.
+- [ESPHome UPK2ESPHome](https://libretiny-eu.github.io/upk2esphome/) provides a way to import an existing CloudCutter profile and generate a base template for the device.
 - [OpenBK7231T_App Configuration Generator](https://openbekeniot.github.io/webapp/templateImporter.html) provides a tool to take CloudCutter device data and generate a template.
 
-If you used a device that only matches profile, the pins may not match, and you may need to probe your device either physically or with a pin scanner such as [ESPHome Kickstart](https://github.com/libretuya/esphome-kickstart) which lets you bind to pins on-the-fly to monitor device interaction.
+If you used a device that only matches profile, the pins may not match, and you may need to probe your device either physically or with a pin scanner such as [ESPHome Kickstart](https://github.com/libretiny-eu/esphome-kickstart) which lets you bind to pins on-the-fly to monitor device interaction.
 
 If a CloudCutter device has no `device_configuration` section or has `user-config-ty`, `iot-config-ty`, or `common-ty` in the profile name, the device is likely TuyaMCU controlled and you must set up a TuyaMCU module on RX1/TX1 to control the device.
