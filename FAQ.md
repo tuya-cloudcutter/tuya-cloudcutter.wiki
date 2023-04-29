@@ -115,7 +115,7 @@ After you complete the Tuya-CloudCutter process, you may need to restart your OS
 There are custom firmware projects already available for BK7231 (*in alphabetical order*):
 
 - [ESPHome](https://github.com/kuba2k2/libretuya-esphome), based on [LibreTiny core](https://github.com/kuba2k2/libretiny) / [docs](https://docs.libretiny.eu/docs/projects/esphome/) - ESPHome is a system to control your devices by simple yet powerful configuration files and control them remotely through Home Automation systems
-- [OpenBK7231T_App](https://github.com/openshwprojects/OpenBK7231T_App) (OpenBeken) / [supported devices list](https://openbekeniot.github.io/webapp/devicesList.html), [Youtube flashing guides](https://www.youtube.com/playlist?list=PLzbXEc2ebpH0CZDbczAXT94BuSGrd_GoM), [Youtube tips and tricks](https://www.youtube.com/watch?v=x4p3JHXbK1E), [docs](https://github.com/openshwprojects/OpenBK7231T_App/blob/main/docs/README.md) - Tasmota/Esphome replacement for new Tuya modules featuring MQTT and Home Assistant compatibility
+- [OpenBK7231T_App](https://github.com/openshwprojects/OpenBK7231T_App) (OpenBeken) / [supported devices list](https://openbekeniot.github.io/webapp/devicesList.html), [Youtube flashing guides](https://www.youtube.com/playlist?list=PLzbXEc2ebpH0CZDbczAXT94BuSGrd_GoM), [Youtube tips and tricks](https://www.youtube.com/playlist?list=PLzbXEc2ebpH0I8m_Cfbqv1MTlQuBKYvlx), [docs](https://github.com/openshwprojects/OpenBK7231T_App/blob/main/docs/README.md) - Tasmota/Esphome replacement for new Tuya modules featuring MQTT and Home Assistant compatibility
 
 If your app/project/firmware is not listed here, and you want it to be, this wiki is user editable, or open an issue and we will add it.
 
