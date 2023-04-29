@@ -126,7 +126,7 @@ If your app/project/firmware is not listed here, and you want it to be, this wik
 For devices with direct matching profiles and schema, CloudCutter provides device configuration data if available, though not all devices provide that data.  This is a configuration conversion and is not guaranteed to work or may need some tweaking based on known device functionality.  Some devices may have multiple modules and different configurations.  These are meant to be used as templates and adjusting to match your exact device is left to you.
 
 - [ESPHome UPK2ESPHome](https://libretiny-eu.github.io/upk2esphome/) provides a way to import an existing CloudCutter profile and generate a base template for the device.
-- [OpenBK7231T_App Configuration Generator](https://openbekeniot.github.io/webapp/templateImporter.html) provides a tool to take CloudCutter device data and generate a template.
+- [OpenBK7231T_App Configuration Generator](https://openbekeniot.github.io/webapp/templateImporter.html) provides a tool to take CloudCutter device data and generate a template. You can also import CloudCutter device data directly in OpenBeken web app, see [youtube tutorial](https://www.youtube.com/watch?v=VDbaLR_0YWs) and [article](https://www.elektroda.com/rtvforum/topic3973669.html).
 
 If you used a device that only matches profile, the pins may not match, and you may need to probe your device either physically or with a pin scanner such as [ESPHome Kickstart](https://github.com/libretiny-eu/esphome-kickstart) which lets you bind to pins on-the-fly to monitor device interaction.
 
