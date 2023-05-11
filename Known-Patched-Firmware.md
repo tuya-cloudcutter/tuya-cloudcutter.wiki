@@ -1,0 +1,14 @@
+# Known Patched Firmware
+
+## BK7231T
+* None yet
+
+## BK7231N
+* 1.1.2 oem_bk7231n_garage_door (Tuya Generic QS-WIFI-C03 Gate Opener Switch)
+* 1.1.12 oem_bk7231n_plug (Nous A1 Smart Plug)
+* 1.1.15 oem_bk7231n_plug (various smart plugs)
+* 1.3.3 oem_bk7231n_dctrl_switch (HomeMate 4 Node Smart Switch)
+* 1.3.8 oem_bk7231n_control_switch (ColoRock CR-MINI-V2 Mini Smart Relay)
+* 1.3.10 oem_bk7231n_control_switch (OXT_SWT10 240V 150W 5A Dry Contact Relay)
+* 1.5.10 oem_bk7231n_light_ty (Tuya Generic Light, TuyaOS 3.3.2)
+* 2.0.15 oem_bk7231n_strip_ty (Anko Sunset Light)
