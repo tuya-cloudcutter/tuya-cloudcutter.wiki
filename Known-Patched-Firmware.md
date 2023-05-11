@@ -1,4 +1,5 @@
 # Known Patched Firmware
+The following firmware have been confirmed patched and will not be vulnerable to Tuya-CloudCutter.  You will still be able to serial flash these devices.
 
 ## BK7231T
 * None yet
