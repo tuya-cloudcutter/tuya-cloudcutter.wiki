@@ -6,7 +6,7 @@ The following firmware have been confirmed patched and will not be vulnerable to
 
 ## BK7231N
 * 1.1.2 oem_bk7231n_garage_door (Tuya Generic QS-WIFI-C03 Gate Opener Switch)
-* 1.1.12 oem_bk7231n_plug (Nous A1, Tuya Generic LSPA9 Smart Plugs)
+* 1.1.12 oem_bk7231n_plug (Nous A1, Tuya Generic LSPA9 Smart Plugs, Laser LSH-PLGPM-001)
 * 1.1.15 oem_bk7231n_plug (various smart plugs)
 * 1.3.3 oem_bk7231n_dctrl_switch (HomeMate 4 Node Smart Switch)
 * 1.3.8 oem_bk7231n_control_switch (ColoRock CR-MINI-V2 Mini Smart Relay)
