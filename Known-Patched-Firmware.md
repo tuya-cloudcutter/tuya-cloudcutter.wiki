@@ -12,4 +12,5 @@ The following firmware have been confirmed patched and will not be vulnerable to
 * 1.3.8 oem_bk7231n_control_switch (ColoRock CR-MINI-V2 Mini Smart Relay)
 * 1.3.10 oem_bk7231n_control_switch (OXT_SWT10 240V 150W 5A Dry Contact Relay, Aubess Smart Switch)
 * 1.5.10 oem_bk7231n_light_ty (Tuya Generic Light, TuyaOS 3.3.2)
+* 1.5.21 oem_bk7231n_light_ty (Moes WB-TD5-RWW-GU10-MS)
 * 2.0.15 oem_bk7231n_strip_ty (Anko Sunset Light)
