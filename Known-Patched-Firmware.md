@@ -9,6 +9,7 @@ The following firmware have been confirmed patched and will not be vulnerable to
 * 1.1.12 oem_bk7231n_plug (Nous A1, Tuya Generic LSPA9 Smart Plugs, Laser LSH-PLGPM-001)
 * 1.1.15 oem_bk7231n_plug (various smart plugs)
 * 1.3.3 oem_bk7231n_dctrl_switch (HomeMate 4 Node Smart Switch)
+* 1.3.5 oem_bk7231n_dctrl_switch (Filohome 3-button Switch)
 * 1.3.8 oem_bk7231n_control_switch (ColoRock CR-MINI-V2 Mini Smart Relay)
 * 1.3.10 oem_bk7231n_control_switch (OXT_SWT10 240V 150W 5A Dry Contact Relay, Aubess Smart Switch)
 * 1.5.10 oem_bk7231n_light_ty (Tuya Generic Light, TuyaOS 3.3.2)
