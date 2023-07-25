@@ -13,6 +13,7 @@
 * [Tuya-CloudCutter stops my DNS, but then fails to download docker images or profile data, how can this be resolved?](#tuya-cloudcutter-stops-my-dns-but-then-fails-to-download-docker-images-or-profile-data-how-can-this-be-resolved)
 * [What custom firmware options are available?](#what-custom-firmware-options-are-available)
 * [I have flashed a 3rd party firmware, how can I configure my device?](#i-have-flashed-a-3rd-party-firmware-how-can-i-configure-my-device)
+* [My device gets stuck after DHCP, what can I do?](#my-device-gets-stuck-after-dhcp-what-can-i-do)
 
 ## How do I put my device into slow-blink AP mode?
 
@@ -131,3 +132,19 @@ For devices with direct matching profiles and schema, CloudCutter provides devic
 If you used a device that only matches profile, the pins may not match, and you may need to probe your device either physically or with a pin scanner such as [ESPHome Kickstart](https://github.com/libretiny-eu/esphome-kickstart) which lets you bind to pins on-the-fly to monitor device interaction.
 
 If a CloudCutter device has no `device_configuration` section or has `user-config-ty`, `iot-config-ty`, or `common-ty` in the profile name, the device is likely TuyaMCU controlled and you must set up a TuyaMCU module on RX1/TX1 to control the device.
+
+---
+
+## My device gets stuck after DHCP, what can I do?
+
+If CloudCutter pauses after a device requests DHCP information, the device is having issues with your wireless network, or the timing of its availability.  Sometimes this is simply a timing issue because your CloudCutter device is sending data to the device's AP mode then quickly switching to its own AP mode, and packets can sometimes get lost/missed in this process.  When this happens, try the following procedure:
+
+- Keep CloudCutter running
+- Put the target device back into pairing mode.  You can either continue using slow-blink mode, or use fast-blink mode here if it is more convenient.
+- Open the Smart Life app on an Android or iOS device and attempt to add the device using the instructions for the mode you have put the target device in
+  - When asked for what network to connect to, supply the following information:
+    - SSID: `cloudcutterflash`
+    - Password: `abcdabcd`
+- The device **_will not_** connect to the Smart Life app, **this is normal**.  The device has been cut, so it will no longer actually connect to Smart Life cloud services, but it should now re-connect to the CloudCutter AP and continue where it left off, including re-requesting DHCP information.
+
+Note, your phone may force you to connect to the `cloudcutterflash` AP in order to send the information to the device.  This is fine an will not harm anything, but you will see more unusual requests in your log as a result.
