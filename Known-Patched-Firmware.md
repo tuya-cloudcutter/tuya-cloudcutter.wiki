@@ -15,3 +15,4 @@ The following firmware have been confirmed patched and will not be vulnerable to
 * 1.5.10 oem_bk7231n_light_ty (Tuya Generic Light, TuyaOS 3.3.2)
 * 1.5.21 oem_bk7231n_light_ty (Moes WB-TD5-RWW-GU10-MS, TuyaOS 3.3.40)
 * 2.0.15 oem_bk7231n_strip_ty (Anko Sunset Light)
+* 2.1.0 bk7231n_lowpower_common_ty (devices with TuyaMCU, such as T/H sensors)
