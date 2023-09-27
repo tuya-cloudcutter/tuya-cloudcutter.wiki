@@ -9,6 +9,7 @@ The following firmware have been confirmed patched and will not be vulnerable to
 ## BK7231N
 | Firmware Version | Firmware Class | Devices |
 |---|---|---|
+| 1.0.15 | oem_bk7231n_cutout_self_switch | Taxnele TXCB2-TWM Smart Meter Switch |
 | 1.1.2 | oem_bk7231n_garage_door | Tuya Generic QS-WIFI-C03 Gate Opener Switch |
 | 1.1.12 | oem_bk7231n_plug | Nous A1, Tuya Generic LSPA9 Smart Plugs, Laser LSH-PLGPM-001 |
 | 1.1.15 | oem_bk7231n_plug | various smart plugs |
