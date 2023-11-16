@@ -7,18 +7,18 @@ The following firmware have been confirmed patched and will not be vulnerable to
 * None yet
 
 ## BK7231N
-| Firmware Version | Firmware Class | Devices |
-|---|---|---|
-| 1.0.15 | oem_bk7231n_cutout_self_switch | Taxnele TXCB2-TWM Smart Meter Switch |
-| 1.1.2 | oem_bk7231n_garage_door | Tuya Generic QS-WIFI-C03 Gate Opener Switch |
-| 1.1.12 | oem_bk7231n_plug | Nous A1, Tuya Generic LSPA9 Smart Plugs, Laser LSH-PLGPM-001 |
-| 1.1.15 | oem_bk7231n_plug | various smart plugs |
-| 1.1.17 | oem_bk7231n_plug | various smart plugs |
-| 1.3.3 | oem_bk7231n_dctrl_switch | HomeMate 4 Node Smart Switch |
-| 1.3.5 | oem_bk7231n_dctrl_switch | Filohome 3-button Switch |
-| 1.3.8 | oem_bk7231n_control_switch | ColoRock CR-MINI-V2 Mini Smart Relay |
-| 1.3.10 | oem_bk7231n_control_switch | OXT_SWT10 240V 150W 5A Dry Contact Relay, Aubess Smart Switch |
-| 1.5.10 | oem_bk7231n_light_ty | Tuya Generic Light, TuyaOS 3.3.2 |
-| 1.5.21 | oem_bk7231n_light_ty | Moes WB-TD5-RWW-GU10-MS, TuyaOS 3.3.40 |
-| 2.0.15 | oem_bk7231n_strip_ty | Anko Sunset Light |
-| 2.1.0 | bk7231n_lowpower_common_ty | devices with TuyaMCU, such as T/H sensors |
+| Firmware Version | Firmware Class | Devices | SDK |
+|---|---|---|---|
+| 1.0.15 | oem_bk7231n_cutout_self_switch | Taxnele TXCB2-TWM Smart Meter Switch | 2.3.3 BUILD AT:2023_02_23_14_26_00 |
+| 1.1.2 | oem_bk7231n_garage_door | Tuya Generic QS-WIFI-C03 Gate Opener Switch | 2.3.3 BUILD AT:2022_04_21_00_38_56 |
+| 1.1.12 | oem_bk7231n_plug | Nous A1, Tuya Generic LSPA9 Smart Plugs, Laser LSH-PLGPM-001 | 2.3.3 BUILD AT:2022_04_21_00_35_16 |
+| 1.1.15 | oem_bk7231n_plug | various smart plugs | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
+| 1.1.17 | oem_bk7231n_plug | various smart plugs | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
+| 1.3.3 | oem_bk7231n_dctrl_switch | HomeMate 4 Node Smart Switch | 2.3.3 BUILD AT:2022_12_12_15_15_23 |
+| 1.3.5 | oem_bk7231n_dctrl_switch | Filohome 3-button Switch | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
+| 1.3.8 | oem_bk7231n_control_switch | ColoRock CR-MINI-V2 Mini Smart Relay | 2.3.3 BUILD AT:2022_09_22_12_54_04 |
+| 1.3.10 | oem_bk7231n_control_switch | OXT_SWT10 240V 150W 5A Dry Contact Relay, Aubess Smart Switch | 2.3.3 BUILD AT:2022_12_07_15_29_01 |
+| 1.5.10 | oem_bk7231n_light_ty | Tuya Generic Light | 3.3.2 BUILD AT:2022_09_22_10_47_58 |
+| 1.5.21 | oem_bk7231n_light_ty | Moes WB-TD5-RWW-GU10-MS | 3.3.40 BUILD AT:2023_02_15_14_08_59 |
+| 2.0.15 | oem_bk7231n_strip_ty | Anko Sunset Light | 3.3.2 BUILD AT:2022_08_23_15_27_13 |
+| 2.1.0 | bk7231n_lowpower_common_ty | devices with TuyaMCU, such as T/H sensors | 2.3.1 BUILD AT:2022_08_24_17_22_19 |
