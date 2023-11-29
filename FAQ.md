@@ -14,6 +14,7 @@
 * [What custom firmware options are available?](#what-custom-firmware-options-are-available)
 * [I have flashed a 3rd party firmware, how can I configure my device?](#i-have-flashed-a-3rd-party-firmware-how-can-i-configure-my-device)
 * [My device gets stuck after DHCP, what can I do?](#my-device-gets-stuck-after-dhcp-what-can-i-do)
+* [I got a gateway mismatch but, but it appears to be correct, what can I do?](#i-got-a-gateway-mismatch-but-but-it-appears-to-be-correct-what-can-i-do)
 
 ## How do I put my device into slow-blink AP mode?
 
@@ -148,3 +149,9 @@ If CloudCutter pauses after a device requests DHCP information, the device is ha
 - The device **_will not_** connect to the Smart Life app, **this is normal**.  The device has been cut, so it will no longer actually connect to Smart Life cloud services, but it should now re-connect to the CloudCutter AP and continue where it left off, including re-requesting DHCP information.
 
 Note, your phone may force you to connect to the `cloudcutterflash` AP in order to send the information to the device.  This is fine an will not harm anything, but you will see more unusual requests in your log as a result.
+
+---
+
+## I got a gateway mismatch but, but it appears to be correct, what can I do?
+
+The issue stems from NetworkManager not properly clearing out AP profiles, and the message actually has line returns it it, which is why it is unable to match despite looking correct.  You can resolve this by either running with the `-r` parameter, which will reset NetworkManager and it's profiles, or you can remove the stale NetworkManager profiles in `/etc/NetworkManager/system-connections`
