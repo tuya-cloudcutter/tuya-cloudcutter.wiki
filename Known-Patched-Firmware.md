@@ -9,6 +9,7 @@ The following firmware have been confirmed patched and will not be vulnerable to
 ## BK7231N
 | Firmware Version | Firmware Class | Devices | SDK |
 |---|---|---|---|
+| 1.0.2 | oem_bk7231n_true_symphony_strip_tiandu_feit | Feit 20ft Color Chasing Strip | 2.3.3 BUILD AT:2022_12_22_14_43_36 |
 | 1.0.15 | oem_bk7231n_cutout_self_switch | Taxnele TXCB2-TWM Smart Meter Switch | 2.3.3 BUILD AT:2023_02_23_14_26_00 |
 | 1.1.2 | oem_bk7231n_garage_door | Tuya Generic QS-WIFI-C03 Gate Opener Switch | 2.3.3 BUILD AT:2022_04_21_00_38_56 |
 | 1.1.12 | oem_bk7231n_plug | Nous A1, Tuya Generic LSPA9 Smart Plugs, Laser LSH-PLGPM-001 | 2.3.3 BUILD AT:2022_04_21_00_35_16 |
