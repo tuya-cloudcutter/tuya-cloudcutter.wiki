@@ -9,7 +9,7 @@ The following firmware have been confirmed patched and will not be vulnerable to
 ## BK7231N
 | Firmware Version | Firmware Class | Devices | SDK |
 |---|---|---|---|
-| 1.0.2 | 19DWT_CBU_7231NL | Tuya Generic Door/Window Sensor | 2.3.3 BUILD AT:2022_07_27_22_50_03 |
+| 1.0.2 | 19DWT_CBU_7231NL | Tuya Generic Contact Sensor | 2.3.3 BUILD AT:2022_07_27_22_50_03 |
 | 1.0.2 | oem_bk7231n_true_symphony_strip_tiandu_feit | Feit 20ft Color Chasing Strip | 2.3.3 BUILD AT:2022_12_22_14_43_36 |
 | 1.0.4 | bk7231n_light_strip_shengtai | LSC 3202652 Battletron Gaming Multicolor Light Ball | 3.3.30 BUILD AT:2023_02_24_19_15_47 |
 | 1.0.15 | oem_bk7231n_cutout_self_switch | Taxnele TXCB2-TWM Smart Meter Switch | 2.3.3 BUILD AT:2023_02_23_14_26_00 |
