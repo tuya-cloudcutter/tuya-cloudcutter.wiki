@@ -141,7 +141,7 @@ If a CloudCutter device has no `device_configuration` section or has `user-confi
 If CloudCutter pauses after a device requests DHCP information, the device is having issues with your wireless network, or the timing of its availability.  Sometimes this is simply a timing issue because your CloudCutter device is sending data to the device's AP mode then quickly switching to its own AP mode, and packets can sometimes get lost/missed in this process.  When this happens, try the following procedure:
 
 - Keep CloudCutter running
-- Put the target device back into pairing mode.  You can either continue using slow-blink mode, or use fast-blink mode here if it is more convenient.
+- Put the target device back into pairing mode.  You can either continue using slow-blink mode, or use fast-blink mode here if it is more convenient.  If the device doesn't show up in the SmartLife app using fast-blink, you may need to use the slow-blink mode instead.
 - Open the Smart Life app on an Android or iOS device and attempt to add the device using the instructions for the mode you have put the target device in
   - When asked for what network to connect to, supply the following information:
     - SSID: `cloudcutterflash`
