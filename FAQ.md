@@ -152,7 +152,7 @@ If CloudCutter pauses after a device requests DHCP information, the device is ha
     - Depending on your version of the SmartLife app, the next parts may appear different;
         - If you immediately see a countdown timer, navigate to your phone's WiFi settings, and connect to the device's `A-` prefixed hotspot, then return to the app
         - If you get a screen connect to the device's hotspot, open `Go to Connect` and connect to the device's `A-` prefixed hotspont, then return to the app.  If it gives you the option to `Confirm hot spot connection, next` at the bottom of the screen, choose that option.
-- The device **_will not_** connect to the Smart Life app, **this is normal**.  The device has been cut, so it will no longer actually connect to Smart Life cloud services, but it should now re-connect to the CloudCutter AP and continue where it left off, including re-requesting DHCP information.
+- The device **_will not_** connect to the Smart Life app, **this is normal**.  The device has been cut, so it will no longer actually connect to Smart Life cloud services, but it should now re-connect to the CloudCutter AP and continue where it left off, including re-requesting DHCP information.  If all of this fails, you might consider seeking an older version of SmartLife from a reputable source (such as APKPure, no such option for IOS users) to complete this process, version 4.8.5 is known to work with these instructions.
 
 Note, your phone may force you to connect to the `cloudcutterflash` AP in order to send the information to the device.  This is fine an will not harm anything, but you will see more unusual requests in your log as a result.
 
