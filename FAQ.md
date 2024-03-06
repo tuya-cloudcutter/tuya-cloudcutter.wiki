@@ -142,10 +142,16 @@ If CloudCutter pauses after a device requests DHCP information, the device is ha
 
 - Keep CloudCutter running
 - Put the target device back into pairing mode.  You can either continue using slow-blink mode, or use fast-blink mode here if it is more convenient.  If the device doesn't show up in the SmartLife app using fast-blink, you may need to use the slow-blink mode instead.
-- Open the Smart Life app on an Android or iOS device and attempt to add the device using the instructions for the mode you have put the target device in
-  - When asked for what network to connect to, supply the following information:
-    - SSID: `cloudcutterflash`
-    - Password: `abcdabcd`
+- Open the Smart Life app on an Android or iOS app and follow these steps:
+    - Manually add a device, select `Socket (Wi-Fi)` no matter which device you have.
+    - When asked to enter wifi credentials, use:
+        - SSID: `cloudcutterflash`
+        - Password: `abcdabcd`
+    - Select next until it asks you to select the indicator light or beep method and choose `Slow-Blink`
+        - If you are using a branded app, you may have to change the option in the upper right hand corner from `EZ Mode` to `AP Mode`
+    - Depending on your version of the SmartLife app, the next parts may appear different;
+        - If you immediately see a countdown timer, navigate to your phone's WiFi settings, and connect to the device's `A-` prefixed hotspot, then return to the app
+        - If you get a screen connect to the device's hotspot, open `Go to Connect` and connect to the device's `A-` prefixed hotspont, then return to the app.  If it gives you the option to `Confirm hot spot connection, next` at the bottom of the screen, choose that option.
 - The device **_will not_** connect to the Smart Life app, **this is normal**.  The device has been cut, so it will no longer actually connect to Smart Life cloud services, but it should now re-connect to the CloudCutter AP and continue where it left off, including re-requesting DHCP information.
 
 Note, your phone may force you to connect to the `cloudcutterflash` AP in order to send the information to the device.  This is fine an will not harm anything, but you will see more unusual requests in your log as a result.
