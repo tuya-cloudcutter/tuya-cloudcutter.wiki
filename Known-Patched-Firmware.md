@@ -27,3 +27,4 @@ The following firmware have been confirmed patched and will not be vulnerable to
 | 1.5.21 | oem_bk7231n_light_ty | Moes WB-TD5-RWW-GU10-MS | 3.3.40 BUILD AT:2023_02_15_14_08_59 |
 | 2.0.15 | oem_bk7231n_strip_ty | Anko Sunset Light | 3.3.2 BUILD AT:2022_08_23_15_27_13 |
 | 2.1.0 | bk7231n_lowpower_common_ty | devices with TuyaMCU, such as T/H sensors | 2.3.1 BUILD AT:2022_08_24_17_22_19 |
+| 2.1.5 | bk7231n_lowpower_common_ty | devices with TuyaMCU, such as T/H sensors, Smoke/CO2 | 2.3.1 BUILD AT:2023_06_29_14_47_20 |
