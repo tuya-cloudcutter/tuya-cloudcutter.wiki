@@ -20,6 +20,7 @@ The following firmware have been confirmed patched and will not be vulnerable to
 | 1.1.12 | oem_bk7231n_plug | Nous A1, Tuya Generic LSPA9 Smart Plugs, Laser LSH-PLGPM-001 | 2.3.3 BUILD AT:2022_04_21_00_35_16 |
 | 1.1.15 | oem_bk7231n_plug | Various smart plugs (common firmware) | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
 | 1.1.17 | oem_bk7231n_plug | Various smart plugs | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
+| 1.3.0 | WiFi-LKTMWL21-Temperature-LCD-230612 | Temp & Humidity Sensor | 2.3.3 BUILD AT:2022_07_27_22_50_03 |
 | 1.3.3 | oem_bk7231n_dctrl_switch | HomeMate 4 Node Smart Switch | 2.3.3 BUILD AT:2022_12_12_15_15_23 |
 | 1.3.5 | oem_bk7231n_dctrl_switch | Various smart switches (common firmware) | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
 | 1.3.8 | oem_bk7231n_control_switch | ColoRock CR-MINI-V2 Mini Smart Relay | 2.3.3 BUILD AT:2022_09_22_12_54_04 |
