@@ -16,6 +16,7 @@ The following firmware have been confirmed patched and will not be vulnerable to
 | 1.0.18 | oem_bk7231n_cutout_self_switch | Tongou TO-Q-SY1-JWT | 2.3.3 BUILD AT:2023_02_23_14_26_00 |
 | 1.1.2 | oem_bk7231n_garage_door | Tuya Generic QS-WIFI-C03 Gate Opener Switch | 2.3.3 BUILD AT:2022_04_21_00_38_56 |
 | 1.1.2 | oem_bk7231n_slide_strip_ty | LSC 3203632 RGBIC Strip | 3.3.40 BUILD AT:2023_02_15_14_08_59 |
+| 1.1.5 | oem_bk7231n_dimmer_switch | Dimmer Relay | 2.3.3 BUILD AT:2022_04_21_00_38_56 |
 | 1.1.12 | oem_bk7231n_plug | Nous A1, Tuya Generic LSPA9 Smart Plugs, Laser LSH-PLGPM-001 | 2.3.3 BUILD AT:2022_04_21_00_35_16 |
 | 1.1.15 | oem_bk7231n_plug | Various smart plugs (common firmware) | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
 | 1.1.17 | oem_bk7231n_plug | Various smart plugs | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
