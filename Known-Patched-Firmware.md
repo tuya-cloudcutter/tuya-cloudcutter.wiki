@@ -22,7 +22,7 @@ The following firmware have been confirmed patched and will not be vulnerable to
 | 1.1.17 | oem_bk7231n_plug | Various smart plugs | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
 | 1.3.0 | WiFi-LKTMWL21-Temperature-LCD-230612 | Temp & Humidity Sensor | 2.3.3 BUILD AT:2022_07_27_22_50_03 |
 | 1.3.3 | oem_bk7231n_dctrl_switch | HomeMate 4 Node Smart Switch | 2.3.3 BUILD AT:2022_12_12_15_15_23 |
-| 1.3.5 | oem_bk7231n_dctrl_switch | Various smart switches (common firmware) | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
+| 1.3.5 [*](#-notes) | oem_bk7231n_dctrl_switch [*](#-notes) | Various smart switches (common firmware) | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
 | 1.3.8 | oem_bk7231n_control_switch | ColoRock CR-MINI-V2 Mini Smart Relay | 2.3.3 BUILD AT:2022_09_22_12_54_04 |
 | 1.3.10 | oem_bk7231n_control_switch | OXT_SWT10 240V 150W 5A Dry Contact Relay, Aubess Smart Switch | 2.3.3 BUILD AT:2022_12_07_15_29_01 |
 | 1.5.10 | oem_bk7231n_light_ty | Tuya Generic Light | 3.3.2 BUILD AT:2022_09_22_10_47_58 |
@@ -30,3 +30,6 @@ The following firmware have been confirmed patched and will not be vulnerable to
 | 2.0.15 | oem_bk7231n_strip_ty | Anko Sunset Light | 3.3.2 BUILD AT:2022_08_23_15_27_13 |
 | 2.1.0 | bk7231n_lowpower_common_ty | devices with TuyaMCU, such as T/H sensors | 2.3.1 BUILD AT:2022_08_24_17_22_19 |
 | 2.1.5 | bk7231n_lowpower_common_ty | devices with TuyaMCU, such as T/H sensors, Smoke/CO2 | 2.3.1 BUILD AT:2023_06_29_14_47_20 |
+
+### * Notes
+For 1.3.5, there are different device classes, switch firmware `oem_bk7231n_dctrl_switch` (which some plugs use) is patched and would require serial flashing.  `oem_bk7231n_dltj_plug_yx` which is a less common plug/power strip is still vulnerable and there is a profile available.
