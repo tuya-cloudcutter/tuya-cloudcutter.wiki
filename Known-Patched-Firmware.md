@@ -28,6 +28,7 @@ The following firmware have been confirmed patched and will not be vulnerable to
 | 1.3.5 [*](#-notes) | oem_bk7231n_dctrl_switch [*](#-notes) | Various smart switches (common firmware) | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
 | 1.3.8 | oem_bk7231n_control_switch | ColoRock CR-MINI-V2 Mini Smart Relay | 2.3.3 BUILD AT:2022_09_22_12_54_04 |
 | 1.3.10 | oem_bk7231n_control_switch | OXT_SWT10 240V 150W 5A Dry Contact Relay, Aubess Smart Switch | 2.3.3 BUILD AT:2022_12_07_15_29_01 |
+| 1.3.16 | oem_bk7231n_control_switch | T34 and various smart plugs | 2.3.3 BUILD AT:2022_12_07_15_29_01 |
 | 1.5.10 | oem_bk7231n_light_ty | Tuya Generic Light | 3.3.2 BUILD AT:2022_09_22_10_47_58 |
 | 1.5.21 | oem_bk7231n_light_ty | Moes WB-TD5-RWW-GU10-MS | 3.3.40 BUILD AT:2023_02_15_14_08_59 |
 | 1.5.29 | oem_bk7231n_light_ty | Bulbs | 3.3.42 BUILD AT:2023_07_27_15_04_45 |
