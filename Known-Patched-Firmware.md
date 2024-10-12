@@ -13,6 +13,7 @@ The following firmware have been confirmed patched and will not be vulnerable to
 | 1.0.2 | oem_bk7231n_true_symphony_strip_tiandu_feit | Feit 20ft Color Chasing Strip | 2.3.3 BUILD AT:2022_12_22_14_43_36 |
 | 1.0.4 | bk7231n_light_strip_shengtai | LSC 3202652 Battletron Gaming Multicolor Light Ball | 3.3.30 BUILD AT:2023_02_24_19_15_47 |
 | 1.0.4 | cuco_plug_wp9_bk_n_com | GHomeSmart WP9 Power Strip | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
+| 1.0.5 | oem_bk7231n_ceiling_light_meike | Artika FLP14-SSWTR-C1WH Skyshade LED Panel | 2.3.3 BUILD AT:2022_12_22_14_43_36 |
 | 1.0.15 | oem_bk7231n_cutout_self_switch | Taxnele TXCB2-TWM Smart Meter Switch | 2.3.3 BUILD AT:2023_02_23_14_26_00 |
 | 1.0.18 | oem_bk7231n_cutout_self_switch | Tongou TO-Q-SY1-JWT | 2.3.3 BUILD AT:2023_02_23_14_26_00 |
 | 1.1.2 | oem_bk7231n_garage_door | Tuya Generic QS-WIFI-C03 Gate Opener Switch | 2.3.3 BUILD AT:2022_04_21_00_38_56 |
