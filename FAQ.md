@@ -1,20 +1,52 @@
 # FAQ
 
+* [How do I find out what firmware version my device has?](#how-do-i-find-out-what-firmware-version-my-device-has)
+* [My device gets stuck after DHCP, what can I do?](#my-device-gets-stuck-after-dhcp-what-can-i-do)
 * [How do I put my device into slow-blink AP mode?](#how-do-i-put-my-device-into-slow-blink-ap-mode)
+* [I'm not sure what module is in my device, how do I find out?](#im-not-sure-what-module-is-in-my-device-how-do-i-find-out)
 * [What is the difference between cutting and flashing](#what-is-the-difference-between-cutting-and-flashing)
 * [Can I uncut a device and connect it back to Tuya?](#can-i-uncut-a-device-and-connect-it-back-to-tuya)
 * [I have already cut my device, but it is not working as expected, what should I do?](#i-have-already-cut-my-device-but-it-is-not-working-as-expected-what-should-i-do)
 * [What is the difference between a profile and a schema?](#what-is-the-difference-between-a-profile-and-a-schema)
 * [I plan to use a 3rd party firmware, do I need to worry about device schemas?](#i-plan-to-use-a-3rd-party-firmware-do-i-need-to-worry-about-device-schemas)
-* [How do I find out what firmware version my device has?](#how-do-i-find-out-what-firmware-version-my-device-has)
-* [I'm not sure what module is in my device, how do I find out?](#im-not-sure-what-module-is-in-my-device-how-do-i-find-out)
 * [I have flashed an incorrect firmware and my device no longer responds, what can I do?](#i-have-flashed-an-incorrect-firmware-and-my-device-no-longer-responds-what-can-i-do)
 * [I have a lot of the same device to flash, how can I make the process easier?](#i-have-a-lot-of-the-same-device-to-flash-how-can-i-make-the-process-easier)
 * [Tuya-CloudCutter stops my DNS, but then fails to download docker images or profile data, how can this be resolved?](#tuya-cloudcutter-stops-my-dns-but-then-fails-to-download-docker-images-or-profile-data-how-can-this-be-resolved)
 * [What custom firmware options are available?](#what-custom-firmware-options-are-available)
 * [I have flashed a 3rd party firmware, how can I configure my device?](#i-have-flashed-a-3rd-party-firmware-how-can-i-configure-my-device)
-* [My device gets stuck after DHCP, what can I do?](#my-device-gets-stuck-after-dhcp-what-can-i-do)
 * [I received a gateway mismatch message but, but it appears to be correct, what can I do?](#i-received-a-gateway-mismatch-message-but-but-it-appears-to-be-correct-what-can-i-do)
+
+## How do I find out what firmware version my device has?
+
+The only currently known way is to pair your device with the SmartLife app (or whatever branded app your device uses), select the device, select the pencil icon (sometimes displayed as 3 dots instead) in the upper-right-hand corner, and select `Device Update`.  Do not worry, this will not automatically start an update, it will take you to a screen that will show one or two versions.  The `Main Module` version is what you need to know.
+
+If your device instantly instructs you to update, you may not be able to see your current version, it may only show you the available version to update to.  You can only assume a lower version is currently installed.  It may be difficult to get to the pencil menu because of a prompt to update, but that Update Firmware button will take you to the same `Device Update` screen.
+
+If your device is not supported by manufacturer and model, you may use this information to instead choose `By firmware version and name` where the version number must match, and if there are multiple, the name must best match the device function you are trying to update.  Please note this method is generally not recommended for cutting as the device may not have full functionality.  We generally only recommend this option for flashing 3rd party firmware.
+
+---
+
+## My device gets stuck after DHCP, what can I do?
+
+If CloudCutter pauses after a device requests DHCP information, the device is having issues with your wireless network, or the timing of its availability.  Sometimes this is simply a timing issue because your CloudCutter device is sending data to the device's AP mode then quickly switching to its own AP mode, and packets can sometimes get lost/missed in this process.  When this happens, try the following procedure:
+
+- Keep CloudCutter running
+- Put the target device back into pairing mode.  You can either continue using slow-blink mode, or use fast-blink mode here if it is more convenient.  If the device doesn't show up in the SmartLife app using fast-blink, you may need to use the slow-blink mode instead.
+- Open the Smart Life app on an Android or iOS app and follow these steps:
+    - Manually add a device, select `Socket (Wi-Fi)` no matter which device you have.
+    - When asked to enter wifi credentials, use:
+        - SSID: `cloudcutterflash`
+        - Password: `abcdabcd`
+    - Select next until it asks you to select the indicator light or beep method and choose `Slow-Blink`
+        - If you are using a branded app, you may have to change the option in the upper right hand corner from `EZ Mode` to `AP Mode`
+    - Depending on your version of the SmartLife app, the next parts may appear different;
+        - If you immediately see a countdown timer, navigate to your phone's WiFi settings, and connect to the device's `A-` prefixed hotspot, then return to the app
+        - If you get a screen connect to the device's hotspot, open `Go to Connect` and connect to the device's `A-` prefixed hotspont, then return to the app.  If it gives you the option to `Confirm hot spot connection, next` at the bottom of the screen, choose that option.
+- The device **_will not_** connect to the Smart Life app, **this is normal**.  The device has been cut, so it will no longer actually connect to Smart Life cloud services, but it should now re-connect to the CloudCutter AP and continue where it left off, including re-requesting DHCP information.  If all of this fails, you might consider seeking an older version of SmartLife from a reputable source (such as APKPure, no such option for IOS users) to complete this process, version 4.8.2 is known to work with these instructions.
+
+Note, your phone may force you to connect to the `cloudcutterflash` AP in order to send the information to the device.  This is fine an will not harm anything, but you will see more unusual requests in your log as a result.
+
+---
 
 ## How do I put my device into slow-blink AP mode?
 
@@ -30,6 +62,18 @@ Once a device is in `EZ Mode`, you must repeat the same process, and the device 
 Some devices allow you to go straight to `AP Mode` by doing the off/on process 6 times without pausing, but some do not.
 
 See https://support.tuya.com/en/help/_detail/K9hut3w10nby8 for more information.
+
+If you are unsure of the reset procedure and the device already has a profile, you can view the profile at https://upk.libretiny.eu/ and search the input data for `rstnum`, which will indicate either how many times you must power cycle or how many seconds you must hold a button to switch between join modes.
+
+---
+
+## I'm not sure what module is in my device, how do I find out?
+
+Tuya ships devices with many modules, with Beken, Realtek, and Espressif being the most common.  You can determine if your device is Espressif or Beken/Realtek by putting your device into `AP Mode` and getting the BSSID (note, not the SSID.  A BSSID is a MAC address in the form of ??:??:??:??:??:??) with a wifi analyzer and look it up with a mac address lookup database such as [macaddress.io](https://macaddress.io/).  If the address is not found or says the vendor company name is `Espressif Inc` the device is Espressif and not supported by Tuya-CloudCutter.  If the vendor company name is `Tuya Smart Inc`, the device is either Beken or Realtek.  There is currently no way to distinguish between the two by BSSID.
+
+Beyond BSSID, the Tuya firmware version number may give a hint to which module is present.
+
+Espressif and Realtek devices are not supported by Tuya-CloudCutter.
 
 ---
 
@@ -60,26 +104,6 @@ A profile is something shared by a group of (but not all) devices.  A schema is 
 ## I plan to use a 3rd party firmware, do I need to worry about device schemas?
 
 No, the schema is only relevant when cutting a device.  To flash a device that shares an existing profile, choose `By firmware version and name`.  It will first instruct you to choose a firmware version, then a manufacturer, then a model.  For firmware flashing, you may choose any manufacturer and model, it will not make any difference, only the firmware version matters.
-
----
-
-## How do I find out what firmware version my device has?
-
-The only currently known way is to pair your device with the SmartLife app (or whatever branded app your device uses), select the device, select the pencil icon (sometimes displayed as 3 dots instead) in the upper-right-hand corner, and select `Device Update`.  Do not worry, this will not automatically start an update, it will take you to a screen that will show one or two versions.  The `Main Module` version is what you need to know.
-
-If your device instantly instructs you to update, you may not be able to see your current version, it may only show you the available version to update to.  You can only assume a lower version is currently installed.  It may be difficult to get to the pencil menu because of a prompt to update, but that Update Firmware button will take you to the same `Device Update` screen.
-
-If your device is not supported by manufacturer and model, you may use this information to instead choose `By firmware version and name` where the version number must match, and if there are multiple, the name must best match the device function you are trying to update.  Please note this method is generally not recommended for cutting as the device may not have full functionality.  We generally only recommend this option for flashing 3rd party firmware.
-
----
-
-## I'm not sure what module is in my device, how do I find out?
-
-Tuya ships devices with many modules, with Beken, Realtek, and Espressif being the most common.  You can determine if your device is Espressif or Beken/Realtek by putting your device into `AP Mode` and getting the BSSID (note, not the SSID.  A BSSID is a MAC address in the form of ??:??:??:??:??:??) with a wifi analyzer and look it up with a mac address lookup database such as [macaddress.io](https://macaddress.io/).  If the address is not found or says the vendor company name is `Espressif Inc` the device is Espressif and not supported by Tuya-CloudCutter.  If the vendor company name is `Tuya Smart Inc`, the device is either Beken or Realtek.  There is currently no way to distinguish between the two by BSSID.
-
-Beyond BSSID, the Tuya firmware version number may give a hint to which module is present.
-
-Espressif and Realtek devices are not supported by Tuya-CloudCutter.
 
 ---
 
@@ -133,28 +157,6 @@ For devices with direct matching profiles and schema, CloudCutter provides devic
 If you used a device that only matches profile, the pins may not match, and you may need to probe your device either physically or with a pin scanner such as [ESPHome Kickstart](https://github.com/libretiny-eu/esphome-kickstart) which lets you bind to pins on-the-fly to monitor device interaction.
 
 If a CloudCutter device has no `device_configuration` section or has `user-config-ty`, `iot-config-ty`, or `common-ty` in the profile name, the device is likely TuyaMCU controlled and you must set up a TuyaMCU module on RX1/TX1 to control the device.
-
----
-
-## My device gets stuck after DHCP, what can I do?
-
-If CloudCutter pauses after a device requests DHCP information, the device is having issues with your wireless network, or the timing of its availability.  Sometimes this is simply a timing issue because your CloudCutter device is sending data to the device's AP mode then quickly switching to its own AP mode, and packets can sometimes get lost/missed in this process.  When this happens, try the following procedure:
-
-- Keep CloudCutter running
-- Put the target device back into pairing mode.  You can either continue using slow-blink mode, or use fast-blink mode here if it is more convenient.  If the device doesn't show up in the SmartLife app using fast-blink, you may need to use the slow-blink mode instead.
-- Open the Smart Life app on an Android or iOS app and follow these steps:
-    - Manually add a device, select `Socket (Wi-Fi)` no matter which device you have.
-    - When asked to enter wifi credentials, use:
-        - SSID: `cloudcutterflash`
-        - Password: `abcdabcd`
-    - Select next until it asks you to select the indicator light or beep method and choose `Slow-Blink`
-        - If you are using a branded app, you may have to change the option in the upper right hand corner from `EZ Mode` to `AP Mode`
-    - Depending on your version of the SmartLife app, the next parts may appear different;
-        - If you immediately see a countdown timer, navigate to your phone's WiFi settings, and connect to the device's `A-` prefixed hotspot, then return to the app
-        - If you get a screen connect to the device's hotspot, open `Go to Connect` and connect to the device's `A-` prefixed hotspont, then return to the app.  If it gives you the option to `Confirm hot spot connection, next` at the bottom of the screen, choose that option.
-- The device **_will not_** connect to the Smart Life app, **this is normal**.  The device has been cut, so it will no longer actually connect to Smart Life cloud services, but it should now re-connect to the CloudCutter AP and continue where it left off, including re-requesting DHCP information.  If all of this fails, you might consider seeking an older version of SmartLife from a reputable source (such as APKPure, no such option for IOS users) to complete this process, version 4.8.2 is known to work with these instructions.
-
-Note, your phone may force you to connect to the `cloudcutterflash` AP in order to send the information to the device.  This is fine an will not harm anything, but you will see more unusual requests in your log as a result.
 
 ---
 
