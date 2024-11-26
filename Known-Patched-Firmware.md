@@ -21,11 +21,11 @@ The following firmware have been confirmed patched and will not be vulnerable to
 | 1.1.5 | oem_bk7231n_dimmer_switch | Dimmer Relay | 2.3.3 BUILD AT:2022_04_21_00_38_56 |
 | 1.1.7 | WD01BDE | Smart Rain Forest Spray System WD-01CE | 2.3.3 BUILD AT:2022_03_02_16_44_57 |
 | 1.1.8 | oem_bk7231n_slide_strip_ty | RGBIC Strips | 3.3.40 BUILD AT:2023_02_15_14_08_59 |
+| 1.1.8 | oem_bk7231n_light_ty_v2 | Tuya Light Bulbs | 3.8.33 BUILD AT:2024_11_07_15_14_31 |
 | 1.1.12 | oem_bk7231n_plug | Nous A1, Tuya Generic LSPA9 Smart Plugs, Laser LSH-PLGPM-001 | 2.3.3 BUILD AT:2022_04_21_00_35_16 |
 | 1.1.14 | oem_bk7231n_slide_strip_ty | RGBIC Strips | 3.3.40 BUILD AT:2023_02_15_14_08_59 |
 | 1.1.15 | oem_bk7231n_plug | Various smart plugs (common firmware) | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
 | 1.1.17 | oem_bk7231n_plug | Various smart plugs (common firmware) | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
-| 1.1.8 | oem_bk7231n_light_ty_v2 | Tuya Light Bulbs | 3.8.33 BUILD AT:2024_11_07_15_14_31 |
 | 1.1.23 | oem_bk7231n_plug | Various smart plugs (common firmware) | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
 | 1.2.7 | QC1094_P1_BK7231N_STRIP3 | Tuya Generic 2CH 5050 LED Controller | 3.7.1 BUILD AT:2023_04_24_12_05_32 |
 | 1.3.0 | WiFi-LKTMWL21-Temperature-LCD-230612 | Temp & Humidity Sensor | 2.3.3 BUILD AT:2022_07_27_22_50_03 |
