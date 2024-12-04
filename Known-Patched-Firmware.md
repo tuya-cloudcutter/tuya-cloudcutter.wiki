@@ -11,6 +11,7 @@ The following firmware have been confirmed patched and will not be vulnerable to
 |---|---|---|---|
 | 1.0.2 | 19DWT_CBU_7231NL | Tuya Generic Contact Sensor | 2.3.3 BUILD AT:2022_07_27_22_50_03 |
 | 1.0.2 | oem_bk7231n_true_symphony_strip_tiandu_feit | Feit 20ft Color Chasing Strip | 2.3.3 BUILD AT:2022_12_22_14_43_36 |
+| 1.0.2 | oem_bk7231n_slide_strip_ty | LSC 3203632 RGBIC LED Strip | 3.8.5 BUILD AT:2024_01_11_18_28_36 |
 | 1.0.4 | bk7231n_light_strip_shengtai | LSC 3202652 Battletron Gaming Multicolor Light Ball | 3.3.30 BUILD AT:2023_02_24_19_15_47 |
 | 1.0.4 | cuco_plug_wp9_bk_n_com | GHomeSmart WP9 Power Strip | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
 | 1.0.5 | oem_bk7231n_ceiling_light_meike | Artika FLP14-SSWTR-C1WH Skyshade LED Panel | 2.3.3 BUILD AT:2022_12_22_14_43_36 |
@@ -23,6 +24,7 @@ The following firmware have been confirmed patched and will not be vulnerable to
 | 1.1.8 | oem_bk7231n_slide_strip_ty | RGBIC Strips | 3.3.40 BUILD AT:2023_02_15_14_08_59 |
 | 1.1.8 | oem_bk7231n_light_ty_v2 | Tuya Light Bulbs | 3.8.33 BUILD AT:2024_11_07_15_14_31 |
 | 1.1.12 | oem_bk7231n_plug | Nous A1, Tuya Generic LSPA9 Smart Plugs, Laser LSH-PLGPM-001 | 2.3.3 BUILD AT:2022_04_21_00_35_16 |
+| 1.1.12 | oem_bk7231n_slide_strip_ty | LSC 3203632 RGBIC LED Strip | 3.3.40 BUILD AT:2023_02_15_14_08_59 |
 | 1.1.14 | oem_bk7231n_slide_strip_ty | RGBIC Strips | 3.3.40 BUILD AT:2023_02_15_14_08_59 |
 | 1.1.15 | oem_bk7231n_plug | Various smart plugs (common firmware) | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
 | 1.1.17 | oem_bk7231n_plug | Various smart plugs (common firmware) | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
