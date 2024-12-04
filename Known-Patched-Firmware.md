@@ -4,7 +4,9 @@ The following firmware have been confirmed patched and will not be vulnerable to
 [A list of closed issues with known patched firmwares.](https://github.com/tuya-cloudcutter/tuya-cloudcutter/issues?q=label%3A%22device+patched+not+exploitable%22+)
 
 ## BK7231T
-* None yet
+| Firmware Version | Firmware Class | Devices | SDK |
+|---|---|---|---|
+| 1.3.14 | oem_bk7231s_ceiling_light_ty | Cloudy Bay 6" RGBCW Recessed Downlight | 1.0.6 BUILD AT:2023_09_18_19_01_20 |
 
 ## BK7231N
 | Firmware Version | Firmware Class | Devices | SDK |
