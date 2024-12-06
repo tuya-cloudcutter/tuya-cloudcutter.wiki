@@ -29,6 +29,7 @@ The following firmware have been confirmed patched and will not be vulnerable to
 | 1.1.12 | oem_bk7231n_slide_strip_ty | LSC 3203632 RGBIC LED Strip | 3.3.40 BUILD AT:2023_02_15_14_08_59 |
 | 1.1.14 | oem_bk7231n_slide_strip_ty | RGBIC Strips | 3.3.40 BUILD AT:2023_02_15_14_08_59 |
 | 1.1.15 | oem_bk7231n_plug | Various smart plugs (common firmware) | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
+| 1.1.16 | oem_bk7231n_slide_strip_ty | RGBIC Strips | 3.3.40 BUILD AT:2023_02_15_14_08_59 |
 | 1.1.17 | oem_bk7231n_plug | Various smart plugs (common firmware) | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
 | 1.1.23 | oem_bk7231n_plug | Various smart plugs (common firmware) | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
 | 1.2.7 | QC1094_P1_BK7231N_STRIP3 | Tuya Generic 2CH 5050 LED Controller | 3.7.1 BUILD AT:2023_04_24_12_05_32 |
