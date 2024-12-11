@@ -14,7 +14,8 @@
 * [Tuya-CloudCutter stops my DNS, but then fails to download docker images or profile data, how can this be resolved?](#tuya-cloudcutter-stops-my-dns-but-then-fails-to-download-docker-images-or-profile-data-how-can-this-be-resolved)
 * [What custom firmware options are available?](#what-custom-firmware-options-are-available)
 * [I have flashed a 3rd party firmware, how can I configure my device?](#i-have-flashed-a-3rd-party-firmware-how-can-i-configure-my-device)
-* [I received a gateway mismatch message but, but it appears to be correct, what can I do?](#i-received-a-gateway-mismatch-message-but-but-it-appears-to-be-correct-what-can-i-do)
+* [I received a gateway mismatch message, but it appears to be correct, what can I do?](#i-received-a-gateway-mismatch-message-but-it-appears-to-be-correct-what-can-i-do)
+* [Can I use my device in Home Assistant after cutting without custom firmware?](#can-i-use-my-device-in-home-assistant-after-cutting-without-custom-firmware)
 
 ## How do I find out what firmware version my device has?
 
@@ -160,6 +161,11 @@ If a CloudCutter device has no `device_configuration` section or has `user-confi
 
 ---
 
-## I received a gateway mismatch message but, but it appears to be correct, what can I do?
+## I received a gateway mismatch message, but it appears to be correct, what can I do?
 
 The issue stems from NetworkManager not properly clearing out AP profiles, and the message actually has line returns it it, which is why it is unable to match despite looking correct.  You can resolve this by either running with the `-r` parameter, which will reset NetworkManager and it's profiles, or you can remove the stale NetworkManager profiles in `/etc/NetworkManager/system-connections`
+
+---
+## Can I use my device in Home Assistant after cutting without custom firmware?
+
+Yes, custom firmware is not required for usage in Home Assistant. After cutting you can install [LocalTuya](https://github.com/rospogrigio/localtuya) using HACS. When done, you can add a new device by using the IP address of the device, the device id and the local key which you receive after cutting. If the plugin has an error with detecting DPS (the features of the device), you can try setting the "Manual DPS" option to _0_ for it to continue.
