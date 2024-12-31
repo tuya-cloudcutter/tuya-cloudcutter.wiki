@@ -47,6 +47,7 @@ The following firmware have been confirmed patched and will not be vulnerable to
 | 1.5.29 | oem_bk7231n_light_ty | Various Bulbs | 3.3.42 BUILD AT:2023_07_27_15_04_45 |
 | 1.5.32 | oem_bk7231n_light_ty | Various Bulbs | 3.3.42 BUILD AT:2023_09_05_15_44_43 |
 | 1.5.40 | oem_bk7231n_light_ty | Various Bulbs | 3.3.43 BUILD AT:2024_05_28_10_52_25 |
+| 1.6.0 | oem_bk7231n_light_ty | Various Bulbs | 3.3.44 BUILD AT:2024_12_12_17_45_32 |
 | 2.0.15 | oem_bk7231n_strip_ty | Anko Sunset Light | 3.3.2 BUILD AT:2022_08_23_15_27_13 |
 | 2.0.19 | oem_bk7231n_strip_ty | RGB Light Strips | 3.3.3 BUILD AT:2022_11_09_10_54_48 |
 | 2.0.21 | oem_bk7231n_strip_ty | RGB Light Strips | 3.3.40 BUILD AT:2022_11_25_18_35_59 |
