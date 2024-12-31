@@ -57,6 +57,7 @@ The following firmware have been confirmed patched and will not be vulnerable to
 | 2.1.15 | bk7231n_common_user_config_ty | devices with TuyaMCU | 2.3.3 BUILD AT:2023_10_25_15_58_47 |
 | 2.1.17 | bk7231n_common_user_config_ty | devices with TuyaMCU | 2.3.3 BUILD AT:2023_11_07_14_04_04 |
 | 3.1.17 | bk7231n_common_user_config_ty | devices with TuyaMCU | 3.8.18 BUILD AT:2024_07_09_13_40_54 |
+| 3.1.28 | bk7231n_common_user_config_ty | devices with TuyaMCU | 3.11.1 BUILD AT:2024_09_27_17_02_39 |
 
 ### * Notes
 For 1.3.5, there are different device classes, switch firmware `oem_bk7231n_dctrl_switch` (which some plugs use) is patched and would require serial flashing.  `oem_bk7231n_dltj_plug_yx` which is a less common plug/power strip is still vulnerable and there is a profile available.
