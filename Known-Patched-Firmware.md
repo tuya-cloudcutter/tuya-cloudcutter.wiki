@@ -56,6 +56,7 @@ The following firmware have been confirmed patched and will not be vulnerable to
 | 2.0.28 | oem_bk7231n_strip_ty | RGB Light Strips | 3.3.43 BUILD AT:2024_06_06_18_10_27 |
 | 2.1.0 | bk7231n_lowpower_common_ty | devices with TuyaMCU, such as T/H sensors | 2.3.1 BUILD AT:2022_08_24_17_22_19 |
 | 2.1.5 | bk7231n_lowpower_common_ty | devices with TuyaMCU, such as T/H sensors, Smoke/CO2 | 2.3.1 BUILD AT:2023_06_29_14_47_20 |
+| 2.1.12 | bk7231n_lowpower_common_ty | devices with TuyaMCU, such as T/H sensors, Smoke/CO2 | 2.3.1 BUILD AT:2024_09_04_16_12_04 |
 | 2.1.15 | bk7231n_common_user_config_ty | devices with TuyaMCU | 2.3.3 BUILD AT:2023_10_25_15_58_47 |
 | 2.1.17 | bk7231n_common_user_config_ty | devices with TuyaMCU | 2.3.3 BUILD AT:2023_11_07_14_04_04 |
 | 3.1.17 | bk7231n_common_user_config_ty | devices with TuyaMCU | 3.8.18 BUILD AT:2024_07_09_13_40_54 |
