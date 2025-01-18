@@ -20,6 +20,7 @@ The following firmware have been confirmed patched and will not be vulnerable to
 | 1.0.5 | oem_bk7231n_ceiling_light_meike | Artika FLP14-SSWTR-C1WH Skyshade LED Panel | 2.3.3 BUILD AT:2022_12_22_14_43_36 |
 | 1.0.15 | oem_bk7231n_cutout_self_switch | Taxnele TXCB2-TWM Smart Meter Switch | 2.3.3 BUILD AT:2023_02_23_14_26_00 |
 | 1.0.18 | oem_bk7231n_cutout_self_switch | Tongou TO-Q-SY1-JWT | 2.3.3 BUILD AT:2023_02_23_14_26_00 |
+| 1.0.22 | oem_bk7231n_light_ty_v2 | Tuya Light Bulbs | 3.8.19 BUILD AT:2024_08_20_18_17_44 |
 | 1.1.2 | oem_bk7231n_garage_door | Tuya Generic QS-WIFI-C03 Gate Opener Switch | 2.3.3 BUILD AT:2022_04_21_00_38_56 |
 | 1.1.2 | oem_bk7231n_slide_strip_ty | LSC 3203632 RGBIC Strip | 3.3.40 BUILD AT:2023_02_15_14_08_59 |
 | 1.1.5 | oem_bk7231n_dimmer_switch | Dimmer Relay | 2.3.3 BUILD AT:2022_04_21_00_38_56 |
