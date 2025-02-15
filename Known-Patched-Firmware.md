@@ -43,6 +43,7 @@ The following firmware have been confirmed patched and will not be vulnerable to
 | 1.3.1 | oem_bk7231n_slide_strip_ty | RGBIC Strips | 3.3.44 BUILD AT:2024_12_12_17_45_32 |
 | 1.3.3 | oem_bk7231n_dctrl_switch | HomeMate 4 Node Smart Switch | 2.3.3 BUILD AT:2022_12_12_15_15_23 |
 | 1.3.5 [*](#-notes) | oem_bk7231n_dctrl_switch [*](#-notes) | Various smart switches (common firmware) | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
+| 1.3.7 | oem_bk7231n_dctrl_switch | Various smart switches | BUILD AT:2025_01_06_16_54_08 |
 | 1.3.8 | oem_bk7231n_control_switch | ColoRock CR-MINI-V2 Mini Smart Relay | 2.3.3 BUILD AT:2022_09_22_12_54_04 |
 | 1.3.10 | oem_bk7231n_control_switch | OXT_SWT10 240V 150W 5A Dry Contact Relay, Aubess Smart Switch | 2.3.3 BUILD AT:2022_12_07_15_29_01 |
 | 1.3.16 | oem_bk7231n_control_switch | T34 and various smart plugs | 2.3.3 BUILD AT:2022_12_07_15_29_01 |
