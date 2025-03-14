@@ -64,6 +64,7 @@ The following firmware have been confirmed patched and will not be vulnerable to
 | 2.1.12 | bk7231n_lowpower_common_ty | devices with TuyaMCU, such as T/H sensors, Smoke/CO2 | 2.3.1 BUILD AT:2024_09_04_16_12_04 |
 | 2.1.15 | bk7231n_common_user_config_ty | devices with TuyaMCU | 2.3.3 BUILD AT:2023_10_25_15_58_47 |
 | 2.1.17 | bk7231n_common_user_config_ty | devices with TuyaMCU | 2.3.3 BUILD AT:2023_11_07_14_04_04 |
+| 3.1.16 | bk7231n_common_user_config_ty | devices with TuyaMCU | 3.8.17 BUILD AT:2024_07_02_16_24_59 |
 | 3.1.17 | bk7231n_common_user_config_ty | devices with TuyaMCU | 3.8.18 BUILD AT:2024_07_09_13_40_54 |
 | 3.1.28 | bk7231n_common_user_config_ty | devices with TuyaMCU | 3.11.1 BUILD AT:2024_09_27_17_02_39 |
 
