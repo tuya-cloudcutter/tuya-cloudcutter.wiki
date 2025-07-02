@@ -31,8 +31,10 @@ The following firmware have been confirmed patched and will not be vulnerable to
 | 1.1.7 | WD01BDE | Smart Rain Forest Spray System WD-01CE | 2.3.3 BUILD AT:2022_03_02_16_44_57 |
 | 1.1.8 | oem_bk7231n_slide_strip_ty | RGBIC Strips | 3.3.40 BUILD AT:2023_02_15_14_08_59 |
 | 1.1.8 | oem_bk7231n_light_ty_v2 | Tuya Light Bulbs | 3.8.33 BUILD AT:2024_11_07_15_14_31 |
+| 1.1.10 | oem_bk7231n_light_ty_v2 | Tuya Light Bulbs | 3.8.33 BUILD AT:2024_11_07_15_14_31 |
 | 1.1.12 | oem_bk7231n_plug | Nous A1, Tuya Generic LSPA9 Smart Plugs, Laser LSH-PLGPM-001 | 2.3.3 BUILD AT:2022_04_21_00_35_16 |
 | 1.1.12 | oem_bk7231n_slide_strip_ty | LSC 3203632 RGBIC LED Strip | 3.3.40 BUILD AT:2023_02_15_14_08_59 |
+| 1.1.13 | oem_bk7231n_light_ty_v2 | Tuya Light Bulbs | 3.8.33 BUILD AT:2024_11_07_15_14_31 |
 | 1.1.14 | oem_bk7231n_slide_strip_ty | RGBIC Strips | 3.3.40 BUILD AT:2023_02_15_14_08_59 |
 | 1.1.15 | oem_bk7231n_plug | Various smart plugs (common firmware) | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
 | 1.1.16 | oem_bk7231n_slide_strip_ty | RGBIC Strips | 3.3.40 BUILD AT:2023_02_15_14_08_59 |
@@ -46,11 +48,12 @@ The following firmware have been confirmed patched and will not be vulnerable to
 | 1.3.1 | oem_bk7231n_slide_strip_ty | RGBIC Strips | 3.3.44 BUILD AT:2024_12_12_17_45_32 |
 | 1.3.3 | oem_bk7231n_dctrl_switch | HomeMate 4 Node Smart Switch | 2.3.3 BUILD AT:2022_12_12_15_15_23 |
 | 1.3.5 [*](#-notes) | oem_bk7231n_dctrl_switch [*](#-notes) | Various smart switches (common firmware) | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
-| 1.3.7 | oem_bk7231n_dctrl_switch | Various smart switches | BUILD AT:2025_01_06_16_54_08 |
+| 1.3.7 | oem_bk7231n_dctrl_switch | Various smart switches | 2.3.3 BUILD AT:2025_01_06_16_54_08 |
 | 1.3.8 | oem_bk7231n_control_switch | ColoRock CR-MINI-V2 Mini Smart Relay | 2.3.3 BUILD AT:2022_09_22_12_54_04 |
 | 1.3.10 | oem_bk7231n_control_switch | OXT_SWT10 240V 150W 5A Dry Contact Relay, Aubess Smart Switch | 2.3.3 BUILD AT:2022_12_07_15_29_01 |
 | 1.3.16 | oem_bk7231n_control_switch | T34 and various smart plugs | 2.3.3 BUILD AT:2022_12_07_15_29_01 |
 | 1.3.18 | oem_bk7231n_control_switch | Various smart plugs including 3-CH USB Relay | 2.3.3 BUILD AT:2022_12_07_15_29_01 |
+| 1.4.0 | oem_bk7231n_control_switch | Various smart switches | 2.3.3 BUILD AT:2025_01_06_16_54_08 |
 | 1.5.10 | oem_bk7231n_light_ty | Various Bulbs | 3.3.2 BUILD AT:2022_09_22_10_47_58 |
 | 1.5.21 | oem_bk7231n_light_ty | Various Bulbs | 3.3.40 BUILD AT:2023_02_15_14_08_59 |
 | 1.5.29 | oem_bk7231n_light_ty | Various Bulbs | 3.3.42 BUILD AT:2023_07_27_15_04_45 |
