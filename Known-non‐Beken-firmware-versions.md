@@ -1,0 +1,40 @@
+If a profile doesn't already exist for CloudCutter, and it is not on the [known patched firmware](https://github.com/tuya-cloudcutter/tuya-cloudcutter/wiki/Known-Patched-Firmware), it may be missing because it belongs to a non-Beken module.  The following is a list of known common firmware versions belonging to other modules.  Matching a firmware version here doesn't guarantee your device matches, as firmware versions are not unique, but it could be a hint you need to check/verify.  This list is not definitive, just more commonly known devices.
+
+## ESP8266
+| Firmware Version | Firmware Class | Devices |
+|---|---|---|
+| 1.0.1 | cuco_sw2_america_adjust | Gosund Plugs |
+| 1.0.3 | HYS_01_089_SOCKET | Teckin Plugs |
+| 1.0.9 | oem_esp_plug | Plugs / Switches |
+| 1.0.9 | esp_common_raw_lowper | Battery TuyaMCU devices |
+| 1.1.0 | esp_common_raw_lowper | Battery TuyaMCU devices |
+| 1.1.0 | oem_esp_plug | Plugs / Switches |
+| 1.1.1 | oem_esp_plug | Plugs / Switches |
+| 1.1.1 | oem_esp_hlw8032_2plug_kuke | Energy Monitoring Double Plugs |
+| 1.1.2 | oem_esp_dltj | Energy Monitoring Plugs |
+| 1.1.4 | oem_esp_dltj | Energy Monitoring Plugs |
+| 1.1.5 | oem_esp_switch | Relays / Switches |
+| 1.1.6 | oem_esp_dltj | Energy Monitoring Plugs |
+| 1.1.7 | oem_esp_dltj | Energy Monitoring Plugs |
+| 1.6.1 | oem_esp_light | Bulbs / Lights |
+| 2.1.9 | oem_tuya_irbox | IR Repeaters |
+| 3.1.1 | esp_common_e2s | Garage Door Openers |
+| 3.1.4 | esp_common_raw | TuyaMCU Devices |
+| 3.3.8 | oem_esp_light_tuya | Bulbs / Lights |
+| 3.3.30 | oem_esp_light_tuya | Bulbs / Lights |
+| 3.3.31 | oem_esp_light_tuya | Bulbs / Lights |
+
+## Realtek RTL8720CF
+| Firmware Version | Firmware Class | Devices |
+|---|---|---|
+| 1.0.3 | cuco_wp3_5_rtl | Gosund Plugs |
+| 1.0.4 | cuco_plug_po02_rtl_common | Gosund Plugs |
+| 1.0.7 | cuco_plug_po02_rtl_common | Gosund Plugs |
+| 1.0.7 | oem_rtl8720cf_rnd_switch | Switches / Plugs / Power Strips |
+| 1.0.12 | rtl8720cf_common_tcl_air_ty | AC Units |
+| 1.1.0 | oem_rtl8720cf_rnd_switch | Switches / Plugs / Power Strips |
+| 1.1.12 | oem_rtl8720cf_light_ty | Bulbs / Lights |
+| 1.2.4 | rtl8720cf_tls_common_philips | TuyaMCU Devices |
+| 2.5.0 | rtl8720cf_common_user_config_ty | TuyaMCU Devices |
+| 2.5.2 | rtl8720cf_common_user_config_ty | TuyaMCU Devices |
+| 2.6.22 | rtl8720cf_common_user_config_ty | TuyaMCU Devices |
