@@ -40,6 +40,7 @@ If a profile doesn't already exist for CloudCutter, and it is not on the [known 
 | 2.6.22 | rtl8720cf_common_user_config_ty | TuyaMCU Devices |
 
 ## Realtek RTL8720CM
+| Firmware Version | Firmware Class | Devices |
 |---|---|---|
 | 1.4.2 | oem_rtl8720cm_gw_plug | Zigbee/Bluetooth Gateway |
 | 1.17.5 | oem_rtl8720cm_gw_plug | Zigbee/Bluetooth Gateway |
