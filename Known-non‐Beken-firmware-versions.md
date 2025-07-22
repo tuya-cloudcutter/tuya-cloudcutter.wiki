@@ -45,3 +45,16 @@ If a profile doesn't already exist for CloudCutter, and it is not on the [known 
 | 1.4.2 | oem_rtl8720cm_gw_plug | Zigbee/Bluetooth Gateway |
 | 1.17.5 | oem_rtl8720cm_gw_plug | Zigbee/Bluetooth Gateway |
 
+## Beken T1 (BK7238)
+Note: while these are technically Beken, they may not be supported by any tooling or alternative firmware as it is a different platform
+| Firmware Version | Firmware Class | Devices |
+|---|---|---|
+| 1.0.6 | oem_t1_light_ty | Bulbs |
+| 1.0.9 | oem_t1_light_ty | Bulbs |
+| 1.0.11 | oem_t1_light_ty | Bulbs |
+| 1.0.13 | oem_t1_light_ty | Bulbs |
+| 1.0.17 | oem_t1_light_ty | Bulbs |
+| 1.0.21 | oem_t1_light_ty | Bulbs |
+| 1.0.23 | oem_t1_light_ty | Bulbs |
+| 1.0.43 | oem_t1_light_ty | Bulbs |
+
