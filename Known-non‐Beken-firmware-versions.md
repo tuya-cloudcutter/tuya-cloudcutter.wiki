@@ -49,6 +49,8 @@ If a profile doesn't already exist for CloudCutter, and it is not on the [known 
 Note: while these are technically Beken, they may not be supported by any tooling or alternative firmware as it is a different platform
 | Firmware Version | Firmware Class | Devices |
 |---|---|---|
+| 1.0.0 | oem_t1_plug | Energy Monitoring Plug |
+| 1.0.2 | oem_t1_plug | Energy Monitoring Plug |
 | 1.0.6 | oem_t1_light_ty | Bulbs |
 | 1.0.9 | oem_t1_light_ty | Bulbs |
 | 1.0.11 | oem_t1_light_ty | Bulbs |
