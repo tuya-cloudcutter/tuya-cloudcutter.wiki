@@ -49,8 +49,10 @@ If a profile doesn't already exist for CloudCutter, and it is not on the [known 
 Note: while these are technically Beken, they may not be supported by any tooling or alternative firmware as it is a different platform
 | Firmware Version | Firmware Class | Devices |
 |---|---|---|
+| 0.0.5 | oem_t1_irbox_mol_ty | Universal IR Repeater |
 | 1.0.0 | oem_t1_plug | Energy Monitoring Plug |
 | 1.0.2 | oem_t1_plug | Energy Monitoring Plug |
+| 1.0.2 | oem_t1_irbox_mol_ty | Universal IR Repeater |
 | 1.0.6 | oem_t1_light_ty | Bulbs |
 | 1.0.9 | oem_t1_light_ty | Bulbs |
 | 1.0.11 | oem_t1_light_ty | Bulbs |
@@ -59,4 +61,4 @@ Note: while these are technically Beken, they may not be supported by any toolin
 | 1.0.21 | oem_t1_light_ty | Bulbs |
 | 1.0.23 | oem_t1_light_ty | Bulbs |
 | 1.0.43 | oem_t1_light_ty | Bulbs |
-
+| 3.0.22 | t1_common_user_config_ty | TuyaMCU devices |
