@@ -38,6 +38,10 @@ If a profile doesn't already exist for CloudCutter, and it is not on the [known 
 | 2.5.0 | rtl8720cf_common_user_config_ty | TuyaMCU Devices |
 | 2.5.2 | rtl8720cf_common_user_config_ty | TuyaMCU Devices |
 | 2.6.22 | rtl8720cf_common_user_config_ty | TuyaMCU Devices |
+| 2.7.7 | rtl8720cf_common_user_config_ty | TuyaMCU Devices |
+| 2.7.29 | rtl8720cf_common_user_config_ty | TuyaMCU Devices |
+| 3.1.23 | rtl8720cf_common_user_config_ty | TuyaMCU Devices |
+| 3.1.69 | rtl8720cf_common_user_config_ty | TuyaMCU Devices |
 
 ## Realtek RTL8720CM
 | Firmware Version | Firmware Class | Devices |
