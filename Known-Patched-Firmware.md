@@ -40,6 +40,7 @@ The following firmware have been confirmed patched and will not be vulnerable to
 | 1.1.16 | oem_bk7231n_slide_strip_ty | RGBIC Strips | 3.3.40 BUILD AT:2023_02_15_14_08_59 |
 | 1.1.17 | oem_bk7231n_plug | Various smart plugs (common firmware) | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
 | 1.1.23 | oem_bk7231n_plug | Various smart plugs (common firmware) | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
+| 1.2.5 | oem_bk7231n_plug | Various smart plugs (common firmware) | 2.3.3 BUILD AT:2025_08_11_15_31_22 |
 | 1.2.6 | oem_bk7231n_cutout_self_switch | Tuya Generic Circuit Breakers | 2.3.3 BUILD AT: 2025_01_06_16_54_08 |
 | 1.2.7 | QC1094_P1_BK7231N_STRIP3 | Tuya Generic 2CH 5050 LED Controller | 3.7.1 BUILD AT:2023_04_24_12_05_32 |
 | 1.2.12 | oem_bk7231n_slide_strip_ty | RGBIC Strips | 3.3.43 BUILD AT:2024_06_06_18_10_27 |
@@ -51,6 +52,7 @@ The following firmware have been confirmed patched and will not be vulnerable to
 | 1.3.5 [*](#-notes) | oem_bk7231n_dctrl_switch [*](#-notes) | Various smart switches (common firmware) | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
 | 1.3.7 | oem_bk7231n_dctrl_switch | Various smart switches | 2.3.3 BUILD AT:2025_01_06_16_54_08 |
 | 1.3.8 | oem_bk7231n_control_switch | ColoRock CR-MINI-V2 Mini Smart Relay | 2.3.3 BUILD AT:2022_09_22_12_54_04 |
+| 1.3.9 | oem_bk7231n_dctrl_switch | Various smart switches | 2.33 BUILD AT:2025_08_11_15_31_22 |
 | 1.3.10 | oem_bk7231n_control_switch | OXT_SWT10 240V 150W 5A Dry Contact Relay, Aubess Smart Switch | 2.3.3 BUILD AT:2022_12_07_15_29_01 |
 | 1.3.16 | oem_bk7231n_control_switch | T34 and various smart plugs | 2.3.3 BUILD AT:2022_12_07_15_29_01 |
 | 1.3.18 | oem_bk7231n_control_switch | Various smart plugs including 3-CH USB Relay | 2.3.3 BUILD AT:2022_12_07_15_29_01 |
