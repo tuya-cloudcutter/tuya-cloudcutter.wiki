@@ -11,6 +11,7 @@ The following firmware have been confirmed patched and will not be vulnerable to
 ## BK7231N
 | Firmware Version | Firmware Class | Devices | SDK |
 |---|---|---|---|
+| 1.0.0 | 0pcar0yzptykunfl | Dewenwils Heavy Duty 40A Outdoor Plug | 3.3.31 BUILD AT:2023_03_13_10_06_25 |
 | 1.0.2 | 19DWT_CBU_7231NL | Tuya Generic Contact Sensor | 2.3.3 BUILD AT:2022_07_27_22_50_03 |
 | 1.0.2 | oem_bk7231n_true_symphony_strip_tiandu_feit | Feit 20ft Color Chasing Strip | 2.3.3 BUILD AT:2022_12_22_14_43_36 |
 | 1.0.2 | oem_bk7231n_slide_strip_ty | LSC 3203632 RGBIC LED Strip | 3.8.5 BUILD AT:2024_01_11_18_28_36 |
