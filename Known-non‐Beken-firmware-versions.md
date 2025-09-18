@@ -66,3 +66,9 @@ Note: while these are technically Beken, they may not be supported by any toolin
 | 1.0.23 | oem_t1_light_ty | Bulbs |
 | 1.0.43 | oem_t1_light_ty | Bulbs |
 | 3.0.22 | t1_common_user_config_ty | TuyaMCU devices |
+
+## Beken T3 (BK7236)
+Note: while these are technically Beken, they may not be supported by any tooling or alternative firmware as it is a different platform
+| Firmware Version | Firmware Class | Devices |
+|---|---|---|
+| 0.1.5 | oem_t3_plug | Energy Monitoring Plugs |
