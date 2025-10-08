@@ -72,3 +72,13 @@ Note: while these are technically Beken, they may not be supported by any toolin
 | Firmware Version | Firmware Class | Devices |
 |---|---|---|
 | 0.1.5 | oem_t3_plug | Energy Monitoring Plugs |
+
+## Lightning LN882H
+| Firmware Version | Firmware Class | Devices |
+|---|---|---|
+| 1.0.0 | LN882H_1ao7dahkgqvvqtpx | RGBCT Bulbs |
+| 1.0.0 | ele_plug_s138b | Plugs |
+| 1.0.0 | rm_plug1elp_qmygh48d7dckwrcx | Plugs |
+| 1.0.4 | ln_elec_plug | Plugs |
+| 1.0.5 | cuco_plug_sw5b | GHome SW5 Light Switch | 
+| 1.1.3 | cuco_plug_sw5b | GHome SW5 Light Switch |
