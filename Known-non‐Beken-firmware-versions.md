@@ -65,6 +65,7 @@ Note: while these are technically Beken, they may not be supported by any toolin
 | 1.0.21 | oem_t1_light_ty | Bulbs |
 | 1.0.23 | oem_t1_light_ty | Bulbs |
 | 1.0.43 | oem_t1_light_ty | Bulbs |
+| 1.1.1 | oem_t1_irbox_mol_ty | Universal IR Repeater |
 | 3.0.22 | t1_common_user_config_ty | TuyaMCU devices |
 
 ## Beken T3 (BK7236)
