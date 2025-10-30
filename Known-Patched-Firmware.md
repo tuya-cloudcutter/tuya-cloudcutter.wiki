@@ -21,6 +21,7 @@ The following firmware have been confirmed patched and will not be vulnerable to
 | 1.0.4 | oem_bk7231n_light_ty_v2 | Tuya Light Bulbs | 3.8.18 BUILD AT:2024_07_16_11_25_48 |
 | 1.0.5 | oem_bk7231n_ceiling_light_meike | Artika FLP14-SSWTR-C1WH Skyshade LED Panel | 2.3.3 BUILD AT:2022_12_22_14_43_36 |
 | 1.0.5 | oem_bk7231n_light_ty_leishi_feit | Feit A19 OM60 RGBW Bulbs | 3.3.40 BUILD AT:2023_02_15_14_08_59 |
+| 1.0.6 | shengming_huancai_remote | SMAVISTA SAM-D2 RGBAI Downlight | 2.3.3 BUILD AT:2023_02_23_14_26_00 |
 | 1.0.11 | oem_bk7231n_water_sensor_pwm_plus | Leak Sensors | 2.3.1 BUILD AT:2024_08_16_15_20_54 |
 | 1.0.13 | oem_bk7231n_light_atomi | Atomi AT1600 Wall Light Sconce | 2.3.3 BUILD AT:2023_02_23_14_26_00 |
 | 1.0.15 | oem_bk7231n_cutout_self_switch | Taxnele TXCB2-TWM Smart Meter Switch | 2.3.3 BUILD AT:2023_02_23_14_26_00 |
