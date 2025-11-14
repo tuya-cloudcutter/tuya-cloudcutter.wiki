@@ -36,7 +36,6 @@ If a profile doesn't already exist for CloudCutter, and it is not on the [known 
 | 1.1.2 | oem_rtl8720cf_light_ty | Bulbs / Lights |
 | 1.1.12 | oem_rtl8720cf_light_ty | Bulbs / Lights |
 | 1.2.4 | rtl8720cf_tls_common_philips | TuyaMCU Devices |
-| 1.2.17 | oem_rtl8720cm_dynamic_gateway_light_ty | Ceiling Lights |
 | 2.1.6 | rtl8720cf_common_user_config_ty | TuyaMCU Devices |
 | 2.5.0 | rtl8720cf_common_user_config_ty | TuyaMCU Devices |
 | 2.5.2 | rtl8720cf_common_user_config_ty | TuyaMCU Devices |
@@ -49,6 +48,7 @@ If a profile doesn't already exist for CloudCutter, and it is not on the [known 
 ## Realtek RTL8720CM
 | Firmware Version | Firmware Class | Devices |
 |---|---|---|
+| 1.2.17 | oem_rtl8720cm_dynamic_gateway_light_ty | Ceiling Lights |
 | 1.4.2 | oem_rtl8720cm_gw_plug | Zigbee/Bluetooth Gateway |
 | 1.17.5 | oem_rtl8720cm_gw_plug | Zigbee/Bluetooth Gateway |
 
