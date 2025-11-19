@@ -15,6 +15,7 @@ The following firmware have been confirmed patched and will not be vulnerable to
 | 1.0.2 | 19DWT_CBU_7231NL | Tuya Generic Contact Sensor | 2.3.3 BUILD AT:2022_07_27_22_50_03 |
 | 1.0.2 | oem_bk7231n_true_symphony_strip_tiandu_feit | Feit 20ft Color Chasing Strip | 2.3.3 BUILD AT:2022_12_22_14_43_36 |
 | 1.0.2 | oem_bk7231n_slide_strip_ty | LSC 3203632 RGBIC LED Strip | 3.8.5 BUILD AT:2024_01_11_18_28_36 |
+| 1.0.2 | oem_bk7231nl_pir_BS612 | Tuya Generic PIR Sensor | 2.3.3 BUILD AT:2022_07_27_22_50_03 |
 | 1.0.3 | WP3 | GHome WP3 Plug | 3.11.12 BUILD AT:2025_01_07_14_25_09 |
 | 1.0.4 | bk7231n_light_strip_shengtai | LSC 3202652 Battletron Gaming Multicolor Light Ball | 3.3.30 BUILD AT:2023_02_24_19_15_47 |
 | 1.0.4 | cuco_plug_wp9_bk_n_com | GHomeSmart WP9 Power Strip | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
