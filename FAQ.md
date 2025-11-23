@@ -40,7 +40,7 @@ If CloudCutter pauses after a device requests DHCP information, the device is ha
   - Nearby Devices: Optional, useful for bluetooth/fast-blink mode, but slow-blink mode is recommended
 - Open the Smart Life app on an Android or iOS app and follow these steps:
     - Click Add Device button or + button with Add device option
-      - If asked for location access, hit close at the top if available, or continue then hit cancel on the pop-up asking to set
+      - If asked for location access, hit close at the top if available, or continue then hit cancel on the pop-up asking to set, or the already set/ignore option depending on version/screen.
     - Manually add a device, no matter what device you have select either `Socket (Wi-Fi)`
     - When asked to enter wifi credentials, use:
         - SSID: `cloudcutterflash`
