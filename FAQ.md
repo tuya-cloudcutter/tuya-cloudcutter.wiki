@@ -29,20 +29,27 @@ If your device is not supported by manufacturer and model, you may use this info
 
 ## My device gets stuck after DHCP, what can I do?
 
-If CloudCutter pauses after a device requests DHCP information, the device is having issues with your wireless network, or the timing of its availability.  Sometimes this is simply a timing issue because your CloudCutter device is sending data to the device's AP mode then quickly switching to its own AP mode, and packets can sometimes get lost/missed in this process.  When this happens, try the following procedure:
+If CloudCutter pauses after a device requests DHCP information, the device is having issues with your wireless network, or the timing of its availability.  CloudCutter first connects to the AP mode, sends a signal for the device to connect to the CloudCutter wireless network, then starts its AP to finish the exploit.  If the device tries to connect before the AP is ready to accept new connections, the Tuya device will wait 60 seconds before trying to connect again.  Some devices will only start the activation process if they connect on the first try, while most will try on their next connection.
 
 - Keep CloudCutter running
 - Put the target device back into pairing mode.  You can either continue using slow-blink mode, or use fast-blink mode here if it is more convenient.  If the device doesn't show up in the SmartLife app using fast-blink, you may need to use the slow-blink mode instead.
+- Before opening the Smart Life app, please note for the best results, you should have the following permissions set for the app:
+  - Network: Allow (you can change this when done if desired)
+  - Location: *do NOT allow*
+    - The reason for disallowing is because if it is allowed, Smart Life will try to connect to the network, and if it does, it tries to verify it has internet access, which the CloudCutter network will not have.  Without the permission, it will just have the ssid/password as text fields you can fill in manually.
+  - Nearby Devices: Optional, useful for bluetooth/fast-blink mode
 - Open the Smart Life app on an Android or iOS app and follow these steps:
-    - Manually add a device, select `Socket (Wi-Fi)` no matter which device you have.
+    - Click Add Device button or + button with Add device option
+      - If asked for location access, hit continue then hit cancel on the pop-up asking to set
+    - Manually add a device, no matter what device you have, select either `Socket (Wi-Fi)` if doing slow blink or `Socket (BLE+Wi-Fi)` if doing fast blink
     - When asked to enter wifi credentials, use:
         - SSID: `cloudcutterflash`
         - Password: `abcdabcd`
-    - Select next until it asks you to select the indicator light or beep method and choose `Slow-Blink`
+    - Select next until it asks you to select the indicator light or beep method, and select the blink method your device is in
         - If you are using a branded app, you may have to change the option in the upper right hand corner from `EZ Mode` to `AP Mode`
     - Depending on your version of the SmartLife app, the next parts may appear different;
         - If you immediately see a countdown timer, navigate to your phone's WiFi settings, and connect to the device's `A-` prefixed hotspot, then return to the app
-        - If you get a screen connect to the device's hotspot, open `Go to Connect` and connect to the device's `A-` prefixed hotspont, then return to the app.  If it gives you the option to `Confirm hot spot connection, next` at the bottom of the screen, choose that option.
+        - If you get a screen to connect to the device's hotspot, open `Go to Connect` and connect to the device's `A-` prefixed hotspont, then return to the app.  If it gives you the option to `Confirm hot spot connection, next` at the bottom of the screen, choose that option.
 - The device **_will not_** connect to the Smart Life app, **this is normal**.  The device has been cut, so it will no longer actually connect to Smart Life cloud services, but it should now re-connect to the CloudCutter AP and continue where it left off, including re-requesting DHCP information.  If all of this fails, you might consider seeking an older version of SmartLife from a reputable source (such as APKPure, no such option for IOS users) to complete this process, version 4.8.2 is known to work with these instructions.
 
 Note, your phone may force you to connect to the `cloudcutterflash` AP in order to send the information to the device.  This is fine an will not harm anything, but you will see more unusual requests in your log as a result.
