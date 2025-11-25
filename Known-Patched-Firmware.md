@@ -87,4 +87,10 @@ The following firmware have been confirmed patched and will not be vulnerable to
 | 3.1.42 | bk7231n_common_user_config_ty | devices with TuyaMCU | 3.11.13 BUILD AT:2025_07_29_16_01_28 |
 
 ### * Notes
+
 For 1.3.5, there are different device classes, switch firmware `oem_bk7231n_dctrl_switch` (which some plugs use) is patched and would require serial flashing.  `oem_bk7231n_dltj_plug_yx` which is a less common plug/power strip is still vulnerable and there is a profile available.
+
+## RTL8720CF
+| Firmware Version | Firmware Class | Devices | SDK |
+|---|---|---|---|
+| 2.6.22 | rtl8720cf_common_user_config_ty | TuyaMCU devices | 2.3.3 BUILD AT:2023_05_16_18_19_54 |
