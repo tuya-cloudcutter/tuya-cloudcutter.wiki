@@ -1,14 +1,17 @@
 # Known Patched Firmware
+
 The following firmware have been confirmed patched and will not be vulnerable to Tuya-CloudCutter.  You will still be able to serial flash these devices.  If your firmware version is not listed below and also doesn't have a profile, you may want to cross check if your device has a non-Beken module by viewing the [known non-Beken firmware versions](https://github.com/tuya-cloudcutter/tuya-cloudcutter/wiki/Known-non%E2%80%90Beken-firmware-versions)
 
 [A list of closed issues with known patched firmwares.](https://github.com/tuya-cloudcutter/tuya-cloudcutter/issues?q=label%3A%22device+patched+not+exploitable%22+)
 
 ## BK7231T
+
 | Firmware Version | Firmware Class | Devices | SDK |
 |---|---|---|---|
 | 1.3.14 | oem_bk7231s_ceiling_light_ty | Cloudy Bay 6" RGBCW Recessed Downlight | 1.0.6 BUILD AT:2023_09_18_19_01_20 |
 
 ## BK7231N
+
 | Firmware Version | Firmware Class | Devices | SDK |
 |---|---|---|---|
 | 1.0.0 | 0pcar0yzptykunfl | Dewenwils Heavy Duty 40A Outdoor Plug | 3.3.31 BUILD AT:2023_03_13_10_06_25 |
@@ -91,6 +94,14 @@ The following firmware have been confirmed patched and will not be vulnerable to
 For 1.3.5, there are different device classes, switch firmware `oem_bk7231n_dctrl_switch` (which some plugs use) is patched and would require serial flashing.  `oem_bk7231n_dltj_plug_yx` which is a less common plug/power strip is still vulnerable and there is a profile available.
 
 ## RTL8720CF
+
 | Firmware Version | Firmware Class | Devices | SDK |
 |---|---|---|---|
+| 1.0.0 | rtl8720cf_boshi_aircon | Air Conditioners | 2.3.3 BUILD AT:2022_03_02_16_20_08 |
+| 1.0.12 | rtl8720cf_common_tcl_air_ty | Della Minisplit | 3.5.3 BUILD AT:2022_12_07_15_39_39 |
 | 2.6.22 | rtl8720cf_common_user_config_ty | TuyaMCU devices | 2.3.3 BUILD AT:2023_05_16_18_19_54 |
+| 2.7.7 | rtl8720cf_common_user_config_ty | TuyaMCU Devices | 2.3.3 BUILD AT:2023_11_07_13_54_00 |
+| 2.7.29 | rtl8720cf_common_user_config_ty | TuyaMCU Devices | 2.3.3 BUILD AT:2025_07_11_17_01_45 |
+| 3.1.23 | rtl8720cf_common_user_config_ty | TuyaMCU Devices | 3.8.15 BUILD AT:2024_06_07_10_47_12 |
+| 3.1.69 | rtl8720cf_common_user_config_ty | TuyaMCU Devices | 3.11.25 BUILD AT:2025_07_04_17_18_16 |
+
