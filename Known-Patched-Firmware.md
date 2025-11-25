@@ -1,6 +1,6 @@
 # Known Patched Firmware
 
-The following firmware have been confirmed patched and will not be vulnerable to Tuya-CloudCutter.  You will still be able to serial flash these devices.  If your firmware version is not listed below and also doesn't have a profile, you may want to cross check if your device has a non-Beken module by viewing the [known non-Beken firmware versions](https://github.com/tuya-cloudcutter/tuya-cloudcutter/wiki/Known-non%E2%80%90Beken-firmware-versions)
+The following firmware have been confirmed patched and will not be vulnerable to Tuya-CloudCutter.  You will still be able to serial flash these devices.  If your firmware version is not listed below and also doesn't have a profile, you may want to cross check if your device has a non-Beken module by viewing the [known non-compatible firmware versions](https://github.com/tuya-cloudcutter/tuya-cloudcutter/wiki/Known-firmware-versions-from-non%E2%80%90compatible-platforms)
 
 [A list of closed issues with known patched firmwares.](https://github.com/tuya-cloudcutter/tuya-cloudcutter/issues?q=label%3A%22device+patched+not+exploitable%22+)
 
