@@ -1,6 +1,7 @@
-If a profile doesn't already exist for CloudCutter, and it is not on the [known patched firmware](https://github.com/tuya-cloudcutter/tuya-cloudcutter/wiki/Known-Patched-Firmware), it may be missing because it belongs to a non-Beken module.  The following is a list of known common firmware versions belonging to other modules.  Matching a firmware version here doesn't guarantee your device matches, as firmware versions are not unique, but it could be a hint you need to check/verify.  This list is not definitive, just more commonly known devices.
+If a profile doesn't already exist for CloudCutter, and it is not on the [known patched firmware](https://github.com/tuya-cloudcutter/tuya-cloudcutter/wiki/Known-Patched-Firmware), it may be missing because it belongs to a non-compatible platform module.  The following is a list of known common firmware versions belonging to other modules.  Matching a firmware version here doesn't guarantee your device matches, as firmware versions are not unique, but it could be a hint you need to check/verify.  This list is not definitive, just more commonly known devices.
 
 ## ESP8266
+
 | Firmware Version | Firmware Class | Devices |
 |---|---|---|
 | 1.0.1 | cuco_sw2_america_adjust | Gosund Plugs |
@@ -24,28 +25,8 @@ If a profile doesn't already exist for CloudCutter, and it is not on the [known 
 | 3.3.30 | oem_esp_light_tuya | Bulbs / Lights |
 | 3.3.31 | oem_esp_light_tuya | Bulbs / Lights |
 
-## Realtek RTL8720CF
-| Firmware Version | Firmware Class | Devices |
-|---|---|---|
-| 1.0.3 | cuco_wp3_5_rtl | Gosund Plugs |
-| 1.0.4 | cuco_plug_po02_rtl_common | Gosund Plugs |
-| 1.0.7 | cuco_plug_po02_rtl_common | Gosund Plugs |
-| 1.0.7 | oem_rtl8720cf_rnd_switch | Switches / Plugs / Power Strips |
-| 1.0.12 | rtl8720cf_common_tcl_air_ty | AC Units |
-| 1.1.0 | oem_rtl8720cf_rnd_switch | Switches / Plugs / Power Strips |
-| 1.1.2 | oem_rtl8720cf_light_ty | Bulbs / Lights |
-| 1.1.12 | oem_rtl8720cf_light_ty | Bulbs / Lights |
-| 1.2.4 | rtl8720cf_tls_common_philips | TuyaMCU Devices |
-| 2.1.6 | rtl8720cf_common_user_config_ty | TuyaMCU Devices |
-| 2.5.0 | rtl8720cf_common_user_config_ty | TuyaMCU Devices |
-| 2.5.2 | rtl8720cf_common_user_config_ty | TuyaMCU Devices |
-| 2.6.22 | rtl8720cf_common_user_config_ty | TuyaMCU Devices |
-| 2.7.7 | rtl8720cf_common_user_config_ty | TuyaMCU Devices |
-| 2.7.29 | rtl8720cf_common_user_config_ty | TuyaMCU Devices |
-| 3.1.23 | rtl8720cf_common_user_config_ty | TuyaMCU Devices |
-| 3.1.69 | rtl8720cf_common_user_config_ty | TuyaMCU Devices |
-
 ## Realtek RTL8720CM
+
 | Firmware Version | Firmware Class | Devices |
 |---|---|---|
 | 1.2.17 | oem_rtl8720cm_dynamic_gateway_light_ty | Ceiling Lights with Bluetooth Gateway |
@@ -54,6 +35,7 @@ If a profile doesn't already exist for CloudCutter, and it is not on the [known 
 | 1.17.5 | oem_rtl8720cm_gw_plug | Zigbee/Bluetooth Gateway |
 
 ## Beken T1 (BK7238)
+
 Note: while these are technically Beken, they may not be supported by any tooling or alternative firmware as it is a different platform
 | Firmware Version | Firmware Class | Devices |
 |---|---|---|
@@ -75,12 +57,14 @@ Note: while these are technically Beken, they may not be supported by any toolin
 | 3.0.22 | t1_common_user_config_ty | TuyaMCU devices |
 
 ## Beken T3 (BK7236)
+
 Note: while these are technically Beken, they may not be supported by any tooling or alternative firmware as it is a different platform
 | Firmware Version | Firmware Class | Devices |
 |---|---|---|
 | 0.1.5 | oem_t3_plug | Energy Monitoring Plugs |
 
 ## Lightning LN882H
+
 | Firmware Version | Firmware Class | Devices |
 |---|---|---|
 | 1.0.0 | LN882H_1ao7dahkgqvvqtpx | RGBCT Bulbs |
