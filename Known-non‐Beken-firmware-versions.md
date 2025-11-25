@@ -48,7 +48,7 @@ If a profile doesn't already exist for CloudCutter, and it is not on the [known 
 ## Realtek RTL8720CM
 | Firmware Version | Firmware Class | Devices |
 |---|---|---|
-| 1.2.17 | oem_rtl8720cm_dynamic_gateway_light_ty | Ceiling Lights |
+| 1.2.17 | oem_rtl8720cm_dynamic_gateway_light_ty | Ceiling Lights with Bluetooth Gateway |
 | 1.4.2 | oem_rtl8720cm_gw_plug | Zigbee/Bluetooth Gateway |
 | 1.15.3 | oem_rtl8720cm_gw_plug | Zigbee/Bluetooth Gateway |
 | 1.17.5 | oem_rtl8720cm_gw_plug | Zigbee/Bluetooth Gateway |
