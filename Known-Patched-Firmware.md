@@ -47,6 +47,7 @@ The following firmware have been confirmed patched and will not be vulnerable to
 | 1.1.16 | oem_bk7231n_slide_strip_ty | RGBIC Strips | 3.3.40 BUILD AT:2023_02_15_14_08_59 |
 | 1.1.17 | oem_bk7231n_plug | Various smart plugs (common firmware) | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
 | 1.1.23 | oem_bk7231n_plug | Various smart plugs (common firmware) | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
+| 1.2.0 | oem_bk7231n_remotic_ir_ctr_ty | Woox R7246 Smart IR Remote with T&H Sensor | 2.3.3 BUILD AT:2022_06_02_17_46_07 |
 | 1.2.3 | oem_bk7231n_plug | Various smart plugs (common firmware) | 2.3.3 BUILD AT:2025_01_06_16_59_38 |
 | 1.2.5 | oem_bk7231n_plug | Various smart plugs (common firmware) | 2.3.3 BUILD AT:2025_08_11_15_31_22 |
 | 1.2.6 | oem_bk7231n_cutout_self_switch | Tuya Generic Circuit Breakers | 2.3.3 BUILD AT: 2025_01_06_16_54_08 |
