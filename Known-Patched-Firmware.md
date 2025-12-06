@@ -95,6 +95,7 @@ For 1.3.5, there are different device classes, switch firmware `oem_bk7231n_dctr
 
 ## RTL8710BN
 
+Some RTL8710BN devices are _too old_ to be vulnerable, particularly, the SDK 2.0.0 builds
 | Firmware Version | Firmware Class | Devices | SDK |
 |---|---|---|---|
 | 1.0.0 | oem_rtlbn_bl0937_1plug_yuanren_17A_sp22B | Teckin SP22 Plug | 2.0.0 BUILD AT:2019_11_19_14_24_42 |
