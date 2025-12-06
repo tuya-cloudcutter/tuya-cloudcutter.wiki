@@ -93,6 +93,22 @@ The following firmware have been confirmed patched and will not be vulnerable to
 
 For 1.3.5, there are different device classes, switch firmware `oem_bk7231n_dctrl_switch` (which some plugs use) is patched and would require serial flashing.  `oem_bk7231n_dltj_plug_yx` which is a less common plug/power strip is still vulnerable and there is a profile available.
 
+## RTL8710BN
+
+| Firmware Version | Firmware Class | Devices | SDK |
+|---|---|---|---|
+| 1.0.0 | oem_rtlbn_bl0937_1plug_yuanren_17A_sp22B | Teckin SP22 Plug | 2.0.0 BUILD AT:2019_11_19_14_24_42 |
+| 1.0.2 | rtlbn_tls_common_9600 | TuyaMCU devices | 2.0.0 BUILD AT:2019_02_20_20_26_06 |
+| 1.0.3 | rtlbn_tls_common_9600 | TuyaMCU devices | 2.0.0 BUILD AT:2019_06_21_14_56_08 |
+| 1.0.3 | oem_rtlbn_fty_on_off_2M | Switches | 2.0.0 BUILD AT:2019_06_21_14_56_08 |
+| 1.0.4 | oem_rtlbn_dltj_2M | Plugs | 2.0.0 BUILD AT:2019_06_21_14_56_08 |
+| 1.0.5 | rtlbn_tls_common_9600 | TuyaMCU devices | 2.0.0 BUILD AT:2019_10_31_21_06_38 |
+| 1.0.5 | rtlbn_tls_common_115200 | TuyaMCU devices | 2.0.0 BUILD AT:2019_10_31_21_06_38 |
+| 1.0.5 | oem_rtlbn_plug_bl0937_random_maijia | Plugs | 2.0.0 BUILD AT:2019_11_19_14_24_42 |
+
+
+None known yet.
+
 ## RTL8720CF
 
 | Firmware Version | Firmware Class | Devices | SDK |
