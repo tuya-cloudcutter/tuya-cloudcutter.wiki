@@ -16,6 +16,7 @@
 * [I have flashed a 3rd party firmware, how can I configure my device?](#i-have-flashed-a-3rd-party-firmware-how-can-i-configure-my-device)
 * [I received a gateway mismatch message, but it appears to be correct, what can I do?](#i-received-a-gateway-mismatch-message-but-it-appears-to-be-correct-what-can-i-do)
 * [Can I use my device in Home Assistant after cutting without custom firmware?](#can-i-use-my-device-in-home-assistant-after-cutting-without-custom-firmware)
+* [Why do RTL8710BN devices have two profiles for every version?](#why-do-rtl8710bn-devices-have-two-profiles-for-every-version)
 
 ## How do I find out what firmware version my device has?
 
@@ -173,6 +174,13 @@ If a CloudCutter device has no `device_configuration` section or has `user-confi
 The issue stems from NetworkManager not properly clearing out AP profiles, and the message actually has line returns it it, which is why it is unable to match despite looking correct.  You can resolve this by either running with the `-r` parameter, which will reset NetworkManager and it's profiles, or you can remove the stale NetworkManager profiles in `/etc/NetworkManager/system-connections`
 
 ---
+
 ## Can I use my device in Home Assistant after cutting without custom firmware?
 
 Yes, custom firmware is not required for usage in Home Assistant. After cutting you can install [LocalTuya](https://github.com/rospogrigio/localtuya) using HACS. When done, you can add a new device by using the IP address of the device, the device id and the local key which you receive after cutting. If the plugin has an error with detecting DPS (the features of the device), you can try setting the "Manual DPS" option to _0_ for it to continue.
+
+---
+
+## Why do RTL8710BN devices have two profiles for every version?
+
+RTL8710BN uses a dual-OTA slot layout, without mapping the active partition to a specialized memory mapping, meaning the execution addresses the exploits need are in different locations depending on which partition is active.  Most devices will only use one of the profiles provided, but devices that have received OTA updates, or devices that had a different factory starting partition.  If the version matches and one profile doesn't work, try the other.  If both do not work, it is the wrong profile for your device.
