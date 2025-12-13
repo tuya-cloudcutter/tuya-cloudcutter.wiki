@@ -103,6 +103,7 @@ Some RTL8710BN devices are _too old_ to be vulnerable, particularly, the SDK 2.0
 | 1.0.0 | oem_rtlbn_bl0937_1plug_yuanren_17A_sp22B | Teckin SP22 Plug | 2.0.0 BUILD AT:2019_11_19_14_24_42 |
 | 1.0.2 | rtlbn_tls_common_9600 | TuyaMCU devices | 2.0.0 BUILD AT:2019_02_20_20_26_06 |
 | 1.0.3 | rtlbn_tls_common_9600 | TuyaMCU devices | 2.0.0 BUILD AT:2019_06_21_14_56_08 |
+| 1.0.3 | oem_rtlbn_yr_1_plug_simple | Teckin SP23 Plug | 2.0.0 BUILD AT:2019_02_20_20_26_06 |
 | 1.0.3 | oem_rtlbn_fty_on_off_2M | Switches | 2.0.0 BUILD AT:2019_06_21_14_56_08 |
 | 1.0.4 | oem_rtlbn_dltj_2M | Plugs | 2.0.0 BUILD AT:2019_06_21_14_56_08 |
 | 1.0.5 | rtlbn_tls_common_9600 | TuyaMCU devices | 2.0.0 BUILD AT:2019_10_31_21_06_38 |
