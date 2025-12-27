@@ -75,6 +75,7 @@ The following firmware have been confirmed patched and will not be vulnerable to
 | 1.5.40 | oem_bk7231n_light_ty | Various Bulbs | 3.3.43 BUILD AT:2024_05_28_10_52_25 |
 | 1.6.0 | oem_bk7231n_light_ty | Various Bulbs | 3.3.44 BUILD AT:2024_12_12_17_45_32 |
 | 1.6.3 | oem_bk7231n_light_ty | Various Bulbs | 3.3.44 BUILD AT:2024_12_12_17_45_32 |
+| 1.7.23 | oem_bk7231n_matter_plug | Matter Plug | 3.4.152 BUILD AT:2024_03_29_16_50_27 |
 | 2.0.4 | tuyaos_ele_energy_outlet | ELEGRP ASR-M-WH In-Wall Outlet | 3.7.1 BUILD AT:2023_04_24_12_05_32 |
 | 2.0.15 | oem_bk7231n_strip_ty | Anko Sunset Light | 3.3.2 BUILD AT:2022_08_23_15_27_13 |
 | 2.0.19 | oem_bk7231n_strip_ty | RGB Light Strips | 3.3.3 BUILD AT:2022_11_09_10_54_48 |
