@@ -53,7 +53,7 @@ The following firmware have been confirmed patched and will not be vulnerable to
 | 1.2.5 | oem_bk7231n_plug | Various smart plugs (common firmware) | 2.3.3 BUILD AT:2025_08_11_15_31_22 |
 | 1.2.6 | oem_bk7231n_cutout_self_switch | Tuya Generic Circuit Breakers | 2.3.3 BUILD AT: 2025_01_06_16_54_08 |
 | 1.2.7 | QC1094_P1_BK7231N_STRIP3 | Tuya Generic 2CH 5050 LED Controller | 3.7.1 BUILD AT:2023_04_24_12_05_32 |
-| 1.2.10 | oem_bk7231n_cutout_self_switch | Tuya Generic Circuit Breakers |  |
+| 1.2.10 | oem_bk7231n_cutout_self_switch | Tuya Generic Circuit Breakers | 2.3.3 BUILD AT:2025_01_06_16_54_08 |
 | 1.2.12 | oem_bk7231n_slide_strip_ty | RGBIC Strips | 3.3.43 BUILD AT:2024_06_06_18_10_27 |
 | 1.2.19 | oem_bk7231n_ceiling_light_v2_ty | Lumary 4" Downlight | 2.3.3 BUILD AT:2022_12_22_14_55_08 |
 | 1.3.0 | WiFi-LKTMWL21-Temperature-LCD-230612 | Temp & Humidity Sensor | 2.3.3 BUILD AT:2022_07_27_22_50_03 |
