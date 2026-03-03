@@ -55,6 +55,7 @@ Note: while these are technically Beken, they may not be supported by any toolin
 | 1.0.10 | oem_t1_strip_ty | LED Strips |
 | 1.0.11 | oem_t1_light_ty | Bulbs |
 | 1.0.13 | oem_t1_light_ty | Bulbs |
+| 1.0.13 | oem_t1_slide_strip_ty | RGBIC Light Strips |
 | 1.0.14 | oem_t1_strip_ty | LED Strips |
 | 1.0.17 | oem_t1_light_ty | Bulbs |
 | 1.0.21 | oem_t1_light_ty | Bulbs |
