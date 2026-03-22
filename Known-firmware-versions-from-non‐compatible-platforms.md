@@ -43,6 +43,7 @@ Note: while these are technically Beken, they may not be supported by any toolin
 | 0.0.8 | otem_t1_slide_strip_ty | RGBIC Light Strips |
 | 1.0.0 | otem_t1_slide_strip_ty | RGBIC Light Strips |
 | 1.0.0 | oem_t1_plug | Energy Monitoring Plug |
+| 1.0.1 | t1_common_user_config_ir_ty | Universal IR Repeater |
 | 1.0.2 | oem_t1_plug | Energy Monitoring Plug |
 | 1.0.2 | oem_t1_irbox_mol_ty | Universal IR Repeater |
 | 1.0.2 | oem_t1_slide_strip_ty | RGBIC Light Strips |
