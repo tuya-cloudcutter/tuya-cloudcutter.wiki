@@ -64,6 +64,7 @@ Note: while these are technically Beken, they may not be supported by any toolin
 | 1.0.28 | oem_t1_slide_strip_ty | RGBIC Light Strips |
 | 1.0.43 | oem_t1_light_ty | Bulbs |
 | 1.0.51 | oem_t1_light_ty | Bulbs |
+| 1.0.76 | oem_t1_light_ty | Bulbs |
 | 1.1.0 | oem_t1_cutout_self_switch | DIN Rail Breakers |
 | 1.1.1 | oem_t1_irbox_mol_ty | Universal IR Repeater |
 | 1.1.4 | oem_t1_plug | Energy Monitoring Plug |
