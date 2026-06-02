@@ -82,6 +82,7 @@ Note: while these are technically Beken, they may not be supported by any toolin
 | Firmware Version | Firmware Class | Devices |
 |---|---|---|
 | 0.1.5 | oem_t3_plug | Energy Monitoring Plugs |
+| 3.0.41 | bk7236_video_lock_ty | Door Locks |
 
 ## Lightning LN882H
 
