@@ -120,6 +120,7 @@ Some RTL8710BN devices are _too old_ to be vulnerable, particularly, the SDK 2.0
 | 1.0.0 | rtl8720cf_boshi_aircon | Air Conditioners | 2.3.3 BUILD AT:2022_03_02_16_20_08 |
 | 1.0.12 | rtl8720cf_common_tcl_air_ty | Della Minisplit | 3.5.3 BUILD AT:2022_12_07_15_39_39 |
 | 1.0.18 | oem_rtl8720cf_air_all_series_midea | Midea AC + Rebrands | 2.3.3 BUILD AT:2024_05_28_15_11_09 |
+| 1.2.6 | rtl8720cf_common_lock_ty | Door Locks | 2.3.3 BUILD AT:2025_12_29_11_57_07 |
 | 2.6.3 | rtl8720cf_common_user_config_ty | TuyaMCU devices | 2.3.3 BUILD AT:2022_03_02_16_20 |
 | 2.6.22 | rtl8720cf_common_user_config_ty | TuyaMCU devices | 2.3.3 BUILD AT:2023_05_16_18_19_54 |
 | 2.7.7 | rtl8720cf_common_user_config_ty | TuyaMCU Devices | 2.3.3 BUILD AT:2023_11_07_13_54_00 |
