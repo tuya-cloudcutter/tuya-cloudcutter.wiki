@@ -112,6 +112,7 @@ Some RTL8710BN devices are _too old_ to be vulnerable, particularly, the SDK 2.0
 | 1.0.5 | rtlbn_tls_common_9600 | TuyaMCU devices | 2.0.0 BUILD AT:2019_10_31_21_06_38 |
 | 1.0.5 | rtlbn_tls_common_115200 | TuyaMCU devices | 2.0.0 BUILD AT:2019_10_31_21_06_38 |
 | 1.0.5 | oem_rtlbn_plug_bl0937_random_maijia | Plugs | 2.0.0 BUILD AT:2019_11_19_14_24_42 |
+| 1.0.8 | oem_rtlbn_dltj_2M | Plugs | 2.0.0 BUILD AT:2019_09_07_14_56_02 |
 
 ## RTL8720CF
 
