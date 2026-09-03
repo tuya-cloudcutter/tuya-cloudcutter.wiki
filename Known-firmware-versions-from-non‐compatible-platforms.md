@@ -62,7 +62,9 @@ Note: while these are technically Beken, they may not be supported by any toolin
 | 1.0.21 | oem_t1_light_ty | Bulbs |
 | 1.0.23 | oem_t1_light_ty | Bulbs |
 | 1.0.28 | oem_t1_slide_strip_ty | RGBIC Light Strips |
+| 1.0.37 | oem_t1_slide_strip_ty | RGBIC Light Strips |
 | 1.0.43 | oem_t1_light_ty | Bulbs |
+| 1.0.50 | oem_t1_slide_strip_ty | RGBIC Light Strips |
 | 1.0.51 | oem_t1_light_ty | Bulbs |
 | 1.0.76 | oem_t1_light_ty | Bulbs |
 | 1.1.0 | oem_t1_cutout_self_switch | DIN Rail Breakers |
@@ -70,10 +72,12 @@ Note: while these are technically Beken, they may not be supported by any toolin
 | 1.1.4 | oem_t1_plug | Energy Monitoring Plug |
 | 1.1.4 | oem_t1_switch | Switches & Relays |
 | 1.1.6 | oem_t1_plug | Energy Monitoring Plug |
+| 1.1.8 | oem_t1_cutout_self_switch | DIN Rail Breakers |
 | 1.1.9 | oem_t1_switch | Switches & Relays |
 | 1.2.1 | oem_t1_irbox_mol_ty | Universal IR Repeater |
 | 1.2.3 | oem_t1_switch | Switches & Relays |
 | 1.2.5 | oem_t1_switch | Switches & Relays |
+| 1.2.13 | oem_t1_switch | Switches & Relays |
 | 3.0.22 | t1_common_user_config_ty | TuyaMCU devices |
 
 ## Beken T3 (BK7236)
