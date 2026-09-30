@@ -73,6 +73,7 @@ Note: while these are technically Beken, they may not be supported by any toolin
 | 1.1.4 | oem_t1_plug | Energy Monitoring Plug |
 | 1.1.4 | oem_t1_switch | Switches & Relays |
 | 1.1.6 | oem_t1_plug | Energy Monitoring Plug |
+| 1.1.8 | oem_t1_plug | Energy Monitoring Plug |
 | 1.1.8 | oem_t1_cutout_self_switch | DIN Rail Breakers |
 | 1.1.9 | oem_t1_switch | Switches & Relays |
 | 1.2.1 | oem_t1_irbox_mol_ty | Universal IR Repeater |
