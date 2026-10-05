@@ -92,6 +92,7 @@ The following firmware have been confirmed patched and will not be vulnerable to
 | 3.1.17 | bk7231n_common_user_config_ty | devices with TuyaMCU | 3.8.18 BUILD AT:2024_07_09_13_40_54 |
 | 3.1.28 | bk7231n_common_user_config_ty | devices with TuyaMCU | 3.11.1 BUILD AT:2024_09_27_17_02_39 |
 | 3.1.42 | bk7231n_common_user_config_ty | devices with TuyaMCU | 3.11.13 BUILD AT:2025_07_29_16_01_28 |
+| 3.1.64 | bk7231n_common_user_config_ty | devices with TuyaMCU | 3.11.35 BUILD AT:2026_04_10_14_02_21 |
 
 ### * Notes
 
