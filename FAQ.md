@@ -177,7 +177,7 @@ The issue stems from NetworkManager not properly clearing out AP profiles, and t
 
 ## Can I use my device in Home Assistant after cutting without custom firmware?
 
-Yes, custom firmware is not required for usage in Home Assistant. After cutting you can install [LocalTuya](https://github.com/rospogrigio/localtuya) using HACS. When done, you can add a new device by using the IP address of the device, the device id and the local key which you receive after cutting. If the plugin has an error with detecting DPS (the features of the device), you can try setting the "Manual DPS" option to _0_ for it to continue.
+Yes, custom firmware is not required for usage in Home Assistant. After cutting you can install [LocalTuya](https://github.com/rospogrigio/localtuya) using HACS (Note, from HA Version 2026.11 HACS has been replaced by 'marketplace'). When done, you can add a new device by using the IP address of the device, the device id and the local key which you receive after cutting. If the plugin has an error with detecting DPS (the features of the device), you can try setting the "Manual DPS" option to _0_ for it to continue.
 
 ---
 
